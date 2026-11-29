@@ -17,6 +17,10 @@
    49.2107124,
    16.5502187
   ],
+  "koliště, brno - zábrdovice, brno": [
+   49.1998566,
+   16.6095533
+  ],
   "královo pole, slovinská, brno": null,
   "královo pole, vackova, brno": null,
   "mahenova, brno - stránice, brno": [
@@ -45,6 +49,7 @@
    16.6782446
   ],
   "zábrdovice, tkalcovská, brno": null,
+  "čejkovická, brno - židenice, brno": null,
   "černá pole, mathonova, brno": null,
   "štýřice, renneská třída, brno": null,
   "žebětín, bukova, brno": null,
@@ -1598,6 +1603,81 @@
     "transfers": 0
    }
   ],
+  "49.2000,16.6095>station": [
+   {
+    "first_walk_min": 2,
+    "lines": [
+     "9"
+    ],
+    "minutes": 15,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "4"
+    ],
+    "minutes": 17,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 2,
+    "lines": [
+     "9"
+    ],
+    "minutes": 15,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 2,
+    "lines": [
+     "67"
+    ],
+    "minutes": 14,
+    "modes": [
+     "BUS"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "4"
+    ],
+    "minutes": 17,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 2,
+    "lines": [
+     "9"
+    ],
+    "minutes": 15,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 20,
+    "lines": [],
+    "minutes": 20,
+    "modes": [],
+    "transfers": 0
+   }
+  ],
   "49.2000,16.6160>station": [
    {
     "first_walk_min": 5,
@@ -1703,6 +1783,178 @@
     "lines": [],
     "minutes": 20,
     "modes": [],
+    "transfers": 0
+   }
+  ],
+  "49.2020,16.6605>station": [
+   {
+    "first_walk_min": 12,
+    "lines": [
+     "8"
+    ],
+    "minutes": 33,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "78",
+     "9"
+    ],
+    "minutes": 28,
+    "modes": [
+     "BUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 14,
+    "lines": [
+     "201",
+     "S2"
+    ],
+    "minutes": 31,
+    "modes": [
+     "BUS",
+     "REGIONAL_RAIL"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 12,
+    "lines": [
+     "8"
+    ],
+    "minutes": 33,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "25",
+     "8"
+    ],
+    "minutes": 30,
+    "modes": [
+     "TROLLEYBUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 12,
+    "lines": [
+     "10"
+    ],
+    "minutes": 34,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "58",
+     "S3"
+    ],
+    "minutes": 32,
+    "modes": [
+     "BUS",
+     "REGIONAL_RAIL"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 12,
+    "lines": [
+     "8"
+    ],
+    "minutes": 33,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "25",
+     "201",
+     "S2"
+    ],
+    "minutes": 23,
+    "modes": [
+     "TROLLEYBUS",
+     "BUS",
+     "REGIONAL_RAIL"
+    ],
+    "transfers": 2
+   },
+   {
+    "first_walk_min": 12,
+    "lines": [
+     "8"
+    ],
+    "minutes": 33,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "27",
+     "8"
+    ],
+    "minutes": 30,
+    "modes": [
+     "TROLLEYBUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "58",
+     "8"
+    ],
+    "minutes": 32,
+    "modes": [
+     "BUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 12,
+    "lines": [
+     "8"
+    ],
+    "minutes": 33,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 12,
+    "lines": [
+     "8"
+    ],
+    "minutes": 33,
+    "modes": [
+     "TRAM"
+    ],
     "transfers": 0
    }
   ],
