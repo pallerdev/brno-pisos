@@ -4,12 +4,22 @@
  "failures": {},
  "last_digest": "2026-11-28",
  "llm": {
-  "count": 4,
-  "date": "2026-11-28"
+  "count": 3,
+  "date": "2026-11-29"
  },
  "pending": {
   "grupo": [],
-  "yo": []
+  "yo": [
+   {
+    "color": 15844367,
+    "description": "🏠 Habitación 5+kk · 12 m² · eSpolubydleni\n💰 8.500 CZK/mes en total: 8.500 alquiler (energías incluidas)\n🚋 oficina: sin calcular\n🛒 sin datos\n🧺 Lavadora: sí · 🛋️ Amueblado: sí\n📍 Ubicación aproximada: tiempos y distancias orientativos\n❓ Preguntar: transporte sin calcular, ubicación desconocida: falta la calle\n📝 Se ofrece el alquiler de una habitación amueblada e individual en un piso compartido ubicado en la zona de Židenice, en la calle Mutěnická, Brno. Es un lugar tranquilo, ideal para una estudiante que trabaje o viaje los fines de semana, sin mascotas y no fumadora. La disponibilidad es inmediata y el…",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ Nabízím 1 místo 1L pokoj | Panelový byt 5+1(kk)",
+    "url": "https://www.espolubydleni.cz/podnajem-spolubydlici/556018-pronajem-panelovy-byt-zidenice-brno.htm"
+   }
+  ]
  },
  "revisar_last_id": "1575243588961566803",
  "revisar_retries": {},
