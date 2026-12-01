@@ -4,12 +4,41 @@
  "failures": {},
  "last_digest": "2026-11-30",
  "llm": {
-  "count": 3,
-  "date": "2026-11-30"
+  "count": 4,
+  "date": "2026-12-01"
  },
  "pending": {
-  "grupo": [],
-  "yo": []
+  "grupo": [
+   {
+    "color": 15844367,
+    "description": "🏠 Piso entero 3+1 · 67 m² · iDNES\n💰 3 pers. × 10.400 (total 31.200): 23.000 alquiler + 5.700 poplatky + ~2.500 energías (estimado)\n🚋 hlavní nádraží: 24 min · tranvía 8 directo · 5 min andando a la parada\n🛒 Albert · 59 m · ~1 min\n🧺 Lavadora: ? · 🛋️ Amueblado: ?\n📅 Libre desde 01.12.2026\n📍 Ubicación aproximada: tiempos y distancias orientativos\n❓ Preguntar: lavadora no mencionada\n📝 Se alquila un piso completamente reformado de tipo 3+1 y 67 m² con logia en Brno - Starý Lískovec, ubicado en la 3ª planta con ascensor. El inmueble se encuentra cerca de un centro comercial, un centro médico y a 3 minutos de la parada de tranvía, con disponibilidad inmediata. El precio mensual no…",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ pronájem bytu 3+1 67 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-u-posty/6b0ea4124bd52952be0936f4/"
+   }
+  ],
+  "yo": [
+   {
+    "color": 15844367,
+    "description": "🏠 Habitación 1+kk · Bezrealitky · sin comisión\n💰 9.900 CZK/mes en total: 9.900 alquiler (energías incluidas)\n🚋 oficina: 21 min · tranvía 4 → tranvía 9 · 4 min andando a la parada\n🛒 Rapo · 334 m · ~6 min\n🧺 Lavadora: ? · 🛋️ Amueblado: sí\n📅 Libre desde 04.01.2027 · Fianza 9.900\n❓ Preguntar: lavadora no mencionada\n📝 Se alquila una habitación de 1+kk de 7 m² en la calle bratří Čapků, en la zona de Veveří, Brno. Es ideal para estudiantes jóvenes en un piso compartido con ambiente familiar. El precio incluye todos los gastos y la propiedad estará disponible a partir del 4 de enero.",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ Pronájem bytu 1+kk 7 m², bratří Čapků, Brno",
+    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1095264-nabidka-pronajem-bytu-bratri-capku-brno"
+   },
+   {
+    "color": 15844367,
+    "description": "🏠 Habitación 1+kk · Bezrealitky · sin comisión\n💰 8.500 CZK/mes en total: 8.500 alquiler\n🚋 oficina: 21 min · tranvía 4 → tranvía 9 · 4 min andando a la parada\n🛒 Rapo · 334 m · ~6 min\n🧺 Lavadora: ? · 🛋️ Amueblado: sí\n📅 Libre desde 02.02.2027 · Fianza 8.500\n❓ Preguntar: lavadora no mencionada\n📝 Se alquila una habitación de 25 m² en un piso compartido (disposición 4+kk) en la zona de Veveří, Brno, exclusivamente para una estudiante de secundaria o universidad. El ambiente es tranquilo y familiar, siendo un piso para no fumadores con balcón y zonas comunes como cocina y baño. No se especifi…",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ Pronájem bytu 1+kk 25 m², bratří Čapků, Brno",
+    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1095256-nabidka-pronajem-bytu-bratri-capku-brno"
+   }
+  ]
  },
  "revisar_last_id": "1575243588961566803",
  "revisar_retries": {},

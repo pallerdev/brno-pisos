@@ -44,6 +44,10 @@
    49.2165831,
    16.5021189
   ],
+  "u pošty, brno - starý lískovec, brno": [
+   49.1673931,
+   16.5654379
+  ],
   "veveří, staňkova, brno": null,
   "zikova, brno - líšeň, brno": [
    49.2093953,
@@ -123,6 +127,85 @@
      "8"
     ],
     "minutes": 27,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   }
+  ],
+  "49.1675,16.5655>station": [
+   {
+    "first_walk_min": 5,
+    "lines": [
+     "8"
+    ],
+    "minutes": 24,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 5,
+    "lines": [
+     "7"
+    ],
+    "minutes": 24,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 5,
+    "lines": [
+     "8"
+    ],
+    "minutes": 24,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 5,
+    "lines": [
+     "8"
+    ],
+    "minutes": 24,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 5,
+    "lines": [
+     "8"
+    ],
+    "minutes": 24,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 5,
+    "lines": [
+     "7"
+    ],
+    "minutes": 24,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 5,
+    "lines": [
+     "8"
+    ],
+    "minutes": 24,
     "modes": [
      "TRAM"
     ],
@@ -1448,6 +1531,115 @@
     "transfers": 0
    }
   ],
+  "49.1995,16.5905>work": [
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "4"
+    ],
+    "minutes": 27,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "4",
+     "9"
+    ],
+    "minutes": 21,
+    "modes": [
+     "TRAM",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 15,
+    "lines": [
+     "10"
+    ],
+    "minutes": 29,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "4"
+    ],
+    "minutes": 27,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "4",
+     "9"
+    ],
+    "minutes": 22,
+    "modes": [
+     "TRAM",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "4"
+    ],
+    "minutes": 27,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "4",
+     "9"
+    ],
+    "minutes": 21,
+    "modes": [
+     "TRAM",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "4"
+    ],
+    "minutes": 27,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "4",
+     "9"
+    ],
+    "minutes": 22,
+    "modes": [
+     "TRAM",
+     "TRAM"
+    ],
+    "transfers": 1
+   }
+  ],
   "49.1995,16.6195>station": [
    {
     "first_walk_min": 5,
@@ -1953,6 +2145,63 @@
      "8"
     ],
     "minutes": 33,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   }
+  ],
+  "49.2025,16.5945>station": [
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "12"
+    ],
+    "minutes": 22,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "12"
+    ],
+    "minutes": 22,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "12"
+    ],
+    "minutes": 22,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "10"
+    ],
+    "minutes": 23,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "12"
+    ],
+    "minutes": 22,
     "modes": [
      "TRAM"
     ],
