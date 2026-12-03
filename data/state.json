@@ -4,8 +4,8 @@
  "failures": {},
  "last_digest": "2026-11-30",
  "llm": {
-  "count": 6,
-  "date": "2026-12-02"
+  "count": 7,
+  "date": "2026-12-03"
  },
  "pending": {
   "grupo": [
@@ -44,6 +44,15 @@
     },
     "title": "⚠️ pronájem bytu 3+1 89 m²",
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-gorkeho/6b0f2e516f50a468e9007fb7/"
+   },
+   {
+    "color": 15844367,
+    "description": "🏠 Piso entero 3+1 · 107 m² · Bezrealitky · sin comisión\n💰 3 pers. × 9.234 (total 27.700): 26.900 alquiler + 800 poplatky (energías incluidas)\n🚋 hlavní nádraží: 21 min · bus 67 directo · 5 min andando a la parada\n🛒 Obchod pro tebe · 138 m · ~3 min\n🧺 Lavadora: ? · 🛋️ Amueblado: no · 🌳 Lužánky 556 m\n📅 Libre desde 01.02.2027 · Fianza 35.000\n❓ Preguntar: habitación de paso (průchozí), lavadora no mencionada, sin amueblar\n📝 Se alquila un amplio piso de 3+1 y 107 m² en la calle Antonína Slavíka, en el barrio de Černá Pole, Brno, cerca del parque Lužánki. El inmueble se alquila sin amueblar, cuenta con balcón y estará disponible a partir del 1 de febrero de 2027.",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ Pronájem bytu 3+1 107 m², Antonína Slavíka, Brno",
+    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1087442-nabidka-pronajem-bytu-antonina-slavika-brno"
    }
   ],
   "yo": [
@@ -64,6 +73,15 @@
     },
     "title": "⚠️ Pronájem bytu 1+kk 25 m², bratří Čapků, Brno",
     "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1095256-nabidka-pronajem-bytu-bratri-capku-brno"
+   },
+   {
+    "color": 15844367,
+    "description": "🏠 Habitación 3+kk · 30 m² · eSpolubydleni\n💰 9.000 CZK/mes en total: 9.000 alquiler\n🚋 oficina: sin calcular\n🛒 sin datos\n🧺 Lavadora: sí · 🛋️ Amueblado: sí\n📍 Ubicación aproximada: tiempos y distancias orientativos\n❓ Preguntar: transporte sin calcular, ubicación desconocida: falta la calle\n📝 Se ofrece 1 plaza en habitación individual sin paso en un piso compartido 3+1 ubicado en Staré Brno, calle Pekařská. Es una zona excelente con gran accesibilidad al centro y se requiere que el inquilino aporte su propia cama. Se pide una fianza equivalente a un mes de alquiler.",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ Nabízím 1 místo 1L pokoj | Panelový byt 3+1(kk)",
+    "url": "https://www.espolubydleni.cz/podnajem-spolubydlici/556101-pronajem-panelovy-byt-3-1-stare-brno-brno.htm"
    }
   ]
  },
