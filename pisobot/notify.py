@@ -10,9 +10,8 @@ from collections.abc import Callable
 import httpx
 
 from pisobot.config import Config
-from pisobot.enrich.supermarket import haversine_m
-from pisobot.models import Kind, Point, Verdict
-from pisobot.profiles import Candidate, Evaluation
+from pisobot.models import Kind, Verdict
+from pisobot.profiles import Candidate, Evaluation, nearby_landmarks
 
 ICON = {Verdict.PASS: "✅", Verdict.MAYBE: "⚠️", Verdict.FAIL: "❌"}
 COLOR = {Verdict.PASS: 0x2ECC71, Verdict.MAYBE: 0xF1C40F, Verdict.FAIL: 0xE74C3C}
@@ -141,11 +140,10 @@ def build_embed(c: Candidate, ev: Evaluation, cfg: Config, show_profile: bool = 
 
     furnished = listing.furnished if listing.furnished is not None else c.facts.furnished
     extras = f"🧺 Lavadora: {_yes_no(c.facts.washing_machine)} · 🛋️ Amueblado: {_yes_no(furnished)}"
-    park = cfg.raw["landmarks"]["luzanky"]
-    if listing.point is not None:
-        distance = haversine_m(listing.point, Point(park["lat"], park["lon"]))
-        if distance <= park["radius_m"]:
-            extras += f" · 🌳 Lužánky {round(distance)} m"
+    names = profile.get("near_any_landmark", ["luzanky"])
+    for name, distance in nearby_landmarks(listing.point, cfg, names).items():
+        landmark = cfg.raw["landmarks"][name]
+        extras += f" · {landmark['icon']} {landmark['label']} {round(distance)} m"
     lines.append(extras)
 
     when = []

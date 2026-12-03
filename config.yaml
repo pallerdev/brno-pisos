@@ -17,8 +17,16 @@ destinations:
 
 landmarks:
   luzanky:
+    label: "Lužánky"
+    icon: "🌳"
     lat: 49.2068
     lon: 16.6083
+    radius_m: 1000
+  spilberk:
+    label: "Špilberk"
+    icon: "🏰"
+    lat: 49.1943
+    lon: 16.5996
     radius_m: 1000
 
 supermarket:
@@ -45,6 +53,7 @@ profiles:
     kinds: [room, flat]
     max_total: 10000
     star_total: 8000
+    near_any_landmark: [luzanky, spilberk]  # basta entrar en un radio, medido en línea recta
     destination: work
     transit:
       max_minutes: 30
