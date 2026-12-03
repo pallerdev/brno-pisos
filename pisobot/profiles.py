@@ -5,7 +5,8 @@ import math
 from dataclasses import dataclass, field
 
 from pisobot.config import Config
-from pisobot.models import Kind, Listing, Shop, Trip, Verdict
+from pisobot.enrich.supermarket import haversine_m
+from pisobot.models import Kind, Listing, Point, Shop, Trip, Verdict
 from pisobot.parse_text import TextFacts, bedrooms
 
 
@@ -134,6 +135,7 @@ def evaluate(c: Candidate, name: str, cfg: Config) -> Evaluation:
     if listing.kind is Kind.ROOM and facts.shared_bedroom:
         ev.fails.append("habitación compartida (2L)")
 
+    _check_landmarks(ev, listing, cfg, profile)
     _check_transit(ev, c, profile)
     _check_shop(ev, c, cfg)
 
@@ -155,6 +157,27 @@ def evaluate(c: Candidate, name: str, cfg: Config) -> Evaluation:
         ev.verdict = Verdict.MAYBE
     return ev
 
+
+def nearby_landmarks(point: Point | None, cfg: Config, names: list[str]) -> dict[str, float]:
+    distances = {}
+    if point is None:
+        return distances
+    for name in names:
+        landmark = cfg.raw["landmarks"][name]
+        distance = haversine_m(point, Point(landmark["lat"], landmark["lon"]))
+        if distance <= landmark["radius_m"]:
+            distances[name] = distance
+    return distances
+
+def _check_landmarks(ev: Evaluation, listing: Listing, cfg: Config, profile: dict) -> None:
+    names = profile.get("near_any_landmark")
+    if not names or listing.point is None:
+        return
+    if listing.location_precision == "postcode":
+        ev.questions.append("falta confirmar la calle para comprobar si está en la zona buscada")
+    elif not nearby_landmarks(listing.point, cfg, names):
+        labels = [cfg.raw["landmarks"][name]["label"] for name in names]
+        ev.fails.append(f"fuera de la zona buscada ({', '.join(labels)})")
 
 def _group_split(listing: Listing, profile: dict) -> tuple[int | None, list[int]]:
     """Dormitorios conocidos (None si no se sabe) y tamaños de grupo que caben en la vivienda."""

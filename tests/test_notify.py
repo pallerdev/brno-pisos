@@ -44,7 +44,7 @@ def test_pass_embed_for_yo(cfg):
     assert lines[1] == "💰 7.800 CZK/mes en total: 7.000 alquiler + 800 poplatky"
     assert lines[2] == "🚋 oficina: 20 min · tranvía 12 directo · 4 min andando a la parada"
     assert lines[3] == "🛒 Albert · 300 m · ~5 min"
-    assert lines[4] == "🧺 Lavadora: sí · 🛋️ Amueblado: ?"
+    assert lines[4] == "🧺 Lavadora: sí · 🛋️ Amueblado: ? · 🏰 Špilberk 942 m"
     assert "📅 Libre desde 01.02.2027 · Fianza 14.000" in lines
 
 

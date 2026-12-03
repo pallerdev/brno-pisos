@@ -213,6 +213,16 @@ def test_unknown_location_is_maybe(cfg):
     assert "ubicación desconocida: falta la calle" in ev.questions
 
 
+def test_yo_landmark_radius_can_be_adjusted_without_filtering_grupo(cfg):
+    listing = make(kind=Kind.FLAT, disposition="4+kk", rent=8000, fees_include_energy=True, lat=49.184, lon=16.6000)
+    c = cand(listing)
+    assert evaluate(c, "yo", cfg).verdict is Verdict.FAIL
+    assert evaluate(c, "grupo", cfg).verdict is Verdict.PASS
+
+    cfg.raw["landmarks"]["spilberk"]["radius_m"] = 1200
+    assert evaluate(c, "yo", cfg).verdict is Verdict.PASS
+
+
 def test_electric_heating_is_maybe(cfg):
     ev = evaluate(cand(make(), facts=TextFacts(washing_machine=True, electric_heating=True)), "yo", cfg)
     assert ev.verdict is Verdict.MAYBE
@@ -305,7 +315,7 @@ def test_supermarket_fail_depends_on_location_precision(cfg, precision, fails, q
     listing = make(location_precision=precision)
     ev = evaluate(cand(listing, shop=(Shop("Lidl", 49.2, 16.6), 900.0)), "yo", cfg)
     assert ev.fails == fails
-    assert ev.questions == questions
+    assert [question for question in ev.questions if question.startswith("supermercado")] == questions
 
 
 @pytest.mark.parametrize("precision,fails,questions", [
@@ -317,7 +327,7 @@ def test_transit_fail_depends_on_location_precision(cfg, precision, fails, quest
     listing = make(location_precision=precision)
     ev = evaluate(cand(listing, trip=Trip(35, 0, 5, ["BUS"], ["44"])), "yo", cfg)
     assert ev.fails == fails
-    assert ev.questions == questions
+    assert [question for question in ev.questions if question.startswith("transporte")] == questions
 
 
 # --- prefiltro ---

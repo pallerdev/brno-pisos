@@ -119,6 +119,29 @@ def test_passing_room_is_sent_once(cfg, tmp_path):
     assert len(sent) == 1
 
 
+@pytest.mark.parametrize("lat,lon,precision,verdict,landmark", [
+    (49.2068, 16.6083, "exact", "pass", "Lužánky"),
+    (49.1943, 16.5996, "exact", "pass", "Špilberk"),
+    (49.1840, 16.6000, "exact", "fail", None),
+    (49.2068, 16.6083, "postcode", "maybe", None),
+])
+def test_yo_alert_requires_proximity_to_either_landmark(cfg, tmp_path, lat, lon, precision, verdict, landmark):
+    sent, store = Sent(), Store(tmp_path)
+    listing = room(lat=lat, lon=lon, location_precision=precision)
+    deps = deps_with([FakeCollector("fake", [listing])], sent=sent)
+    deps.shops = [Shop("Albert", lat, lon)]
+
+    report = run(cfg, store, deps, MORNING)
+
+    assert report[f"yo_{verdict}"] == 1
+    if landmark:
+        assert len(sent) == 1
+        assert f"{landmark} 0 m" in sent[0][1][0]["description"]
+    else:
+        assert sent == []
+        assert bool(store.state["pending"].get("yo")) is (verdict == "maybe")
+
+
 def test_same_flat_on_two_portals_sent_once(cfg, tmp_path):
     sent = Sent()
     run(cfg, Store(tmp_path), deps_with([FakeCollector("fake", [room("1"), room("2")])], sent=sent), MORNING)
