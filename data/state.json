@@ -5,7 +5,7 @@
  "last_digest": "2026-11-30",
  "llm": {
   "count": 1,
-  "date": "2026-12-04"
+  "date": "2026-12-05"
  },
  "pending": {
   "grupo": [
@@ -62,6 +62,15 @@
     },
     "title": "⚠️ pronájem bytu 3+1 75 m²",
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-dedicka/6b12b9ca763fb7b71d0701da/"
+   },
+   {
+    "color": 15844367,
+    "description": "🏠 Piso entero 4+1 · 81 m² · iDNES · con comisión\n💰 3 pers. × 13.522 · 4 pers. × 10.142 (total 40.565): 28.490 alquiler + 9.075 poplatky + ~3.000 energías (estimado)\n🚋 hlavní nádraží: sin calcular\n🛒 sin datos\n🧺 Lavadora: ? · 🛋️ Amueblado: sí\n📅 Libre desde 05.01.2027\n📍 Ubicación aproximada: tiempos y distancias orientativos\n❓ Preguntar: transporte sin calcular, lavadora no mencionada, ubicación desconocida: falta la calle\n📝 Se alquila un piso de 4+1 y 81 m² situado en la calle Bořetická, en la zona de Židenice, Brno. La vivienda cuenta con cocina equipada, aire acondicionado, balcón y trastero, estando disponible a partir del 1 de febrero de 2027.",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ pronájem bytu 4+1 81 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-boreticka/6b0fff14ff60aa27c60683de/"
    }
   ],
   "yo": [
