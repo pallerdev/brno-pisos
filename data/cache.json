@@ -25,6 +25,7 @@
    49.1998566,
    16.6095533
   ],
+  "komín, branka 358/57, brno": null,
   "královo pole, slovinská, brno": null,
   "královo pole, vackova, brno": null,
   "kubešova, brno - královo pole, brno": [
@@ -699,6 +700,63 @@
     "minutes": 25,
     "modes": [
      "TRAM"
+    ],
+    "transfers": 0
+   }
+  ],
+  "49.1795,16.6885>station": [
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "33"
+    ],
+    "minutes": 29,
+    "modes": [
+     "TROLLEYBUS"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "702"
+    ],
+    "minutes": 30,
+    "modes": [
+     "BUS"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "33"
+    ],
+    "minutes": 29,
+    "modes": [
+     "TROLLEYBUS"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "701"
+    ],
+    "minutes": 30,
+    "modes": [
+     "BUS"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "33"
+    ],
+    "minutes": 29,
+    "modes": [
+     "TROLLEYBUS"
     ],
     "transfers": 0
    }
