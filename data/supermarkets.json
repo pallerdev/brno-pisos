@@ -1,6 +1,6 @@
 {
- "fetched": "2026-11-25",
- "attempted": "2026-12-03",
+ "fetched": "2026-12-04",
+ "attempted": null,
  "shops": [
   {
    "name": "Lidl",
@@ -656,6 +656,11 @@
    "name": "Tesco",
    "lat": 49.1776582,
    "lon": 16.5659924
+  },
+  {
+   "name": "Albert",
+   "lat": 49.1884055,
+   "lon": 16.6148979
   },
   {
    "name": "Billa",
