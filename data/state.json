@@ -2,106 +2,14 @@
  "deliveries": {},
  "failure_alerted": {},
  "failures": {},
- "last_digest": "2026-11-30",
+ "last_digest": "2026-12-05",
  "llm": {
   "count": 2,
   "date": "2026-12-05"
  },
  "pending": {
-  "grupo": [
-   {
-    "color": 15844367,
-    "description": "🏠 Piso entero 3+1 · 67 m² · iDNES\n💰 3 pers. × 10.400 (total 31.200): 23.000 alquiler + 5.700 poplatky + ~2.500 energías (estimado)\n🚋 hlavní nádraží: 24 min · tranvía 8 directo · 5 min andando a la parada\n🛒 Albert · 59 m · ~1 min\n🧺 Lavadora: ? · 🛋️ Amueblado: ?\n📅 Libre desde 01.12.2026\n📍 Ubicación aproximada: tiempos y distancias orientativos\n❓ Preguntar: lavadora no mencionada\n📝 Se alquila un piso completamente reformado de tipo 3+1 y 67 m² con logia en Brno - Starý Lískovec, ubicado en la 3ª planta con ascensor. El inmueble se encuentra cerca de un centro comercial, un centro médico y a 3 minutos de la parada de tranvía, con disponibilidad inmediata. El precio mensual no…",
-    "footer": {
-     "text": "Rutas: Transitous (transitous.org)"
-    },
-    "title": "⚠️ pronájem bytu 3+1 67 m²",
-    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-u-posty/6b0ea4124bd52952be0936f4/"
-   },
-   {
-    "color": 15844367,
-    "description": "🏠 Piso entero 4+kk · 74 m² · Bezrealitky · sin comisión\n💰 3 pers. × 11.834 (total 35.500): 29.000 alquiler + 4.000 poplatky + ~2.500 energías (estimado)\n🚋 hlavní nádraží: 16 min · tranvía 1 directo · 4 min andando a la parada\n🛒 Můjobchod Potraviny · 194 m · ~4 min\n🧺 Lavadora: ? · 🛋️ Amueblado: sí\n📅 Libre desde 01.01.2027 · Fianza 66.000\n❓ Preguntar: caro, solo si compensa, lavadora no mencionada\n📝 Se alquila un amplio apartamento 4+kk de 74 m² con una gran terraza en la calle Hybešova, zona de Staré Brno. El piso se encuentra en buen estado, parcialmente amueblado y cuenta con cocina equipada y baño en proceso de renovación. Está disponible a partir del 1 de enero de 2027.",
-    "footer": {
-     "text": "Rutas: Transitous (transitous.org)"
-    },
-    "title": "⚠️ Pronájem bytu 4+kk 74 m², Hybešova, Brno",
-    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1095281-nabidka-pronajem-bytu-hybesova-brno"
-   },
-   {
-    "color": 15844367,
-    "description": "🏠 Piso entero 3+1 · 72 m² · UlovDomov · con comisión\n💰 3 pers. × 8.167 (total 24.500): 22.000 alquiler + ~2.500 energías (estimado)\n🚋 hlavní nádraží: 20 min · bus 201 → tren S2 · 5 min andando a la parada\n🛒 Penny · 251 m · ~4 min\n🧺 Lavadora: ? · 🛋️ Amueblado: sí\n📅 Libre desde 01.12.2026\n❓ Preguntar: lavadora no mencionada\n📝 Se alquila amplio y luminoso piso de 3+1 (72 m²) en la calle Blatnická, Židenice, Brno. El inmueble está parcialmente amueblado y cuenta con balcón y buenas conexiones de transporte. El alquiler mensual es de 22 000 CZK.",
-    "footer": {
-     "text": "Rutas: Transitous (transitous.org)"
-    },
-    "title": "⚠️ Pronájem bytu 3+1 72 m2",
-    "url": "https://www.ulovdomov.cz/inzerat/pronajem-brno-zidenice-blatnicka-3-1/5689290"
-   },
-   {
-    "color": 15844367,
-    "description": "🏠 Piso entero 3+1 · 89 m² · iDNES · con comisión\n💰 3 pers. × 11.167 (total 33.500): 25.000 alquiler + 6.000 poplatky + ~2.500 energías (estimado)\n🚋 hlavní nádraží: 19 min · tranvía 4 directo · 4 min andando a la parada\n🛒 Rapo · 349 m · ~6 min\n🧺 Lavadora: ? · 🛋️ Amueblado: sí\n📅 Libre desde 01.12.2026\n📍 Ubicación aproximada: tiempos y distancias orientativos\n❓ Preguntar: caro, solo si compensa, lavadora no mencionada\n📝 Se alquila un amplio piso de 3+1 y 89 m² ubicado en la calle Gorkého en Brno - Veveří (centro). El inmueble está parcialmente amueblado y cuenta con techos altos y detalles originales. El alquiler mensual es de 25.000 CZK con 6.000 CZK adicionales de gastos, disponible a partir del 1 de diciembre d…",
-    "footer": {
-     "text": "Rutas: Transitous (transitous.org)"
-    },
-    "title": "⚠️ pronájem bytu 3+1 89 m²",
-    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-gorkeho/6b0f2e516f50a468e9007fb7/"
-   },
-   {
-    "color": 15844367,
-    "description": "🏠 Piso entero 3+1 · 107 m² · Bezrealitky · sin comisión\n💰 3 pers. × 9.234 (total 27.700): 26.900 alquiler + 800 poplatky (energías incluidas)\n🚋 hlavní nádraží: 21 min · bus 67 directo · 5 min andando a la parada\n🛒 Obchod pro tebe · 138 m · ~3 min\n🧺 Lavadora: ? · 🛋️ Amueblado: no · 🌳 Lužánky 556 m\n📅 Libre desde 01.02.2027 · Fianza 35.000\n❓ Preguntar: habitación de paso (průchozí), lavadora no mencionada, sin amueblar\n📝 Se alquila un amplio piso de 3+1 y 107 m² en la calle Antonína Slavíka, en el barrio de Černá Pole, Brno, cerca del parque Lužánki. El inmueble se alquila sin amueblar, cuenta con balcón y estará disponible a partir del 1 de febrero de 2027.",
-    "footer": {
-     "text": "Rutas: Transitous (transitous.org)"
-    },
-    "title": "⚠️ Pronájem bytu 3+1 107 m², Antonína Slavíka, Brno",
-    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1087442-nabidka-pronajem-bytu-antonina-slavika-brno"
-   },
-   {
-    "color": 15844367,
-    "description": "🏠 Piso entero 3+1 · 75 m² · iDNES · con comisión\n💰 3 pers. × 11.467 (total 34.400): 26.000 alquiler + 5.900 poplatky + ~2.500 energías (estimado)\n🚋 hlavní nádraží: 29 min · trolebús 33 directo · 4 min andando a la parada\n🛒 Albert · 319 m · ~5 min\n🧺 Lavadora: sí · 🛋️ Amueblado: sí\n📅 Libre desde 07.12.2026\n❓ Preguntar: caro, solo si compensa\n📝 Se alquila un piso reformado de tipo 3+1 y 75 m² con balcón situado en la calle Dědická, en el barrio de Slatina, Brno. La vivienda cuenta con cocina equipada, lavadora y está parcialmente amueblada, ofreciendo buena conexión de transporte con el centro.",
-    "footer": {
-     "text": "Rutas: Transitous (transitous.org)"
-    },
-    "title": "⚠️ pronájem bytu 3+1 75 m²",
-    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-dedicka/6b12b9ca763fb7b71d0701da/"
-   },
-   {
-    "color": 15844367,
-    "description": "🏠 Piso entero 4+1 · 81 m² · iDNES · con comisión\n💰 3 pers. × 13.522 · 4 pers. × 10.142 (total 40.565): 28.490 alquiler + 9.075 poplatky + ~3.000 energías (estimado)\n🚋 hlavní nádraží: sin calcular\n🛒 sin datos\n🧺 Lavadora: ? · 🛋️ Amueblado: sí\n📅 Libre desde 05.01.2027\n📍 Ubicación aproximada: tiempos y distancias orientativos\n❓ Preguntar: transporte sin calcular, lavadora no mencionada, ubicación desconocida: falta la calle\n📝 Se alquila un piso de 4+1 y 81 m² situado en la calle Bořetická, en la zona de Židenice, Brno. La vivienda cuenta con cocina equipada, aire acondicionado, balcón y trastero, estando disponible a partir del 1 de febrero de 2027.",
-    "footer": {
-     "text": "Rutas: Transitous (transitous.org)"
-    },
-    "title": "⚠️ pronájem bytu 4+1 81 m²",
-    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-boreticka/6b0fff14ff60aa27c60683de/"
-   }
-  ],
-  "yo": [
-   {
-    "color": 15844367,
-    "description": "🏠 Habitación 1+kk · Bezrealitky · sin comisión\n💰 9.900 CZK/mes en total: 9.900 alquiler (energías incluidas)\n🚋 oficina: 21 min · tranvía 4 → tranvía 9 · 4 min andando a la parada\n🛒 Rapo · 334 m · ~6 min\n🧺 Lavadora: ? · 🛋️ Amueblado: sí\n📅 Libre desde 04.01.2027 · Fianza 9.900\n❓ Preguntar: lavadora no mencionada\n📝 Se alquila una habitación de 1+kk de 7 m² en la calle bratří Čapků, en la zona de Veveří, Brno. Es ideal para estudiantes jóvenes en un piso compartido con ambiente familiar. El precio incluye todos los gastos y la propiedad estará disponible a partir del 4 de enero.",
-    "footer": {
-     "text": "Rutas: Transitous (transitous.org)"
-    },
-    "title": "⚠️ Pronájem bytu 1+kk 7 m², bratří Čapků, Brno",
-    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1095264-nabidka-pronajem-bytu-bratri-capku-brno"
-   },
-   {
-    "color": 15844367,
-    "description": "🏠 Habitación 1+kk · Bezrealitky · sin comisión\n💰 8.500 CZK/mes en total: 8.500 alquiler\n🚋 oficina: 21 min · tranvía 4 → tranvía 9 · 4 min andando a la parada\n🛒 Rapo · 334 m · ~6 min\n🧺 Lavadora: ? · 🛋️ Amueblado: sí\n📅 Libre desde 02.02.2027 · Fianza 8.500\n❓ Preguntar: lavadora no mencionada\n📝 Se alquila una habitación de 25 m² en un piso compartido (disposición 4+kk) en la zona de Veveří, Brno, exclusivamente para una estudiante de secundaria o universidad. El ambiente es tranquilo y familiar, siendo un piso para no fumadores con balcón y zonas comunes como cocina y baño. No se especifi…",
-    "footer": {
-     "text": "Rutas: Transitous (transitous.org)"
-    },
-    "title": "⚠️ Pronájem bytu 1+kk 25 m², bratří Čapků, Brno",
-    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1095256-nabidka-pronajem-bytu-bratri-capku-brno"
-   },
-   {
-    "color": 15844367,
-    "description": "🏠 Habitación 3+kk · 30 m² · eSpolubydleni\n💰 9.000 CZK/mes en total: 9.000 alquiler\n🚋 oficina: sin calcular\n🛒 sin datos\n🧺 Lavadora: sí · 🛋️ Amueblado: sí\n📍 Ubicación aproximada: tiempos y distancias orientativos\n❓ Preguntar: transporte sin calcular, ubicación desconocida: falta la calle\n📝 Se ofrece 1 plaza en habitación individual sin paso en un piso compartido 3+1 ubicado en Staré Brno, calle Pekařská. Es una zona excelente con gran accesibilidad al centro y se requiere que el inquilino aporte su propia cama. Se pide una fianza equivalente a un mes de alquiler.",
-    "footer": {
-     "text": "Rutas: Transitous (transitous.org)"
-    },
-    "title": "⚠️ Nabízím 1 místo 1L pokoj | Panelový byt 3+1(kk)",
-    "url": "https://www.espolubydleni.cz/podnajem-spolubydlici/556101-pronajem-panelovy-byt-3-1-stare-brno-brno.htm"
-   }
-  ]
+  "grupo": [],
+  "yo": []
  },
  "revisar_last_id": "1575243588961566803",
  "revisar_retries": {},
