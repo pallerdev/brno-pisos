@@ -2,10 +2,10 @@
  "deliveries": {},
  "failure_alerted": {},
  "failures": {},
- "last_digest": "2026-12-05",
+ "last_digest": "2026-12-06",
  "llm": {
-  "count": 2,
-  "date": "2026-12-05"
+  "count": 1,
+  "date": "2026-12-06"
  },
  "pending": {
   "grupo": [],

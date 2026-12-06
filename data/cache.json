@@ -9,6 +9,10 @@
    49.2198987,
    16.5490407
   ],
+  "brno - líšeň, brno": [
+   49.214812,
+   16.6995496
+  ],
   "brno - židenice, brno": [
    49.1979615,
    16.6435716
@@ -44,6 +48,10 @@
   "mahenova, brno - stránice, brno": [
    49.196233,
    16.584622
+  ],
+  "neumannova, brno - pisárky, brno": [
+   49.1966973,
+   16.575378
   ],
   "oderská, brno - starý lískovec, brno": [
    49.1710716,
@@ -1618,6 +1626,80 @@
      "TRAM"
     ],
     "transfers": 1
+   }
+  ],
+  "49.1965,16.5755>station": [
+   {
+    "first_walk_min": 10,
+    "lines": [
+     "1"
+    ],
+    "minutes": 30,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "38",
+     "4"
+    ],
+    "minutes": 31,
+    "modes": [
+     "TROLLEYBUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "38",
+     "35",
+     "1"
+    ],
+    "minutes": 29,
+    "modes": [
+     "TROLLEYBUS",
+     "TROLLEYBUS",
+     "TRAM"
+    ],
+    "transfers": 2
+   },
+   {
+    "first_walk_min": 10,
+    "lines": [
+     "1"
+    ],
+    "minutes": 30,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 10,
+    "lines": [
+     "1"
+    ],
+    "minutes": 30,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 10,
+    "lines": [
+     "1"
+    ],
+    "minutes": 30,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
    }
   ],
   "49.1965,16.6090>work": [
@@ -3821,6 +3903,47 @@
      "TRAM"
     ],
     "transfers": 0
+   }
+  ],
+  "49.2150,16.6995>station": [
+   {
+    "first_walk_min": 8,
+    "lines": [
+     "58",
+     "8"
+    ],
+    "minutes": 40,
+    "modes": [
+     "BUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 8,
+    "lines": [
+     "58",
+     "S3"
+    ],
+    "minutes": 40,
+    "modes": [
+     "BUS",
+     "REGIONAL_RAIL"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 8,
+    "lines": [
+     "58",
+     "8"
+    ],
+    "minutes": 44,
+    "modes": [
+     "BUS",
+     "TRAM"
+    ],
+    "transfers": 1
    }
   ],
   "49.2165,16.5020>station": [
