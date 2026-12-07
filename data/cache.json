@@ -1,5 +1,9 @@
 {
  "geo": {
+  "antonína procházky, brno - pisárky, brno": [
+   49.1928818,
+   16.5645069
+  ],
   "babičkova, brno - černá pole, brno": [
    49.2122191,
    16.6201882
@@ -1290,6 +1294,80 @@
     "lines": [],
     "minutes": 19,
     "modes": [],
+    "transfers": 0
+   }
+  ],
+  "49.1930,16.5645>station": [
+   {
+    "first_walk_min": 3,
+    "lines": [
+     "37",
+     "1"
+    ],
+    "minutes": 26,
+    "modes": [
+     "TROLLEYBUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 8,
+    "lines": [
+     "1"
+    ],
+    "minutes": 28,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 2,
+    "lines": [
+     "44",
+     "1"
+    ],
+    "minutes": 27,
+    "modes": [
+     "BUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 8,
+    "lines": [
+     "1"
+    ],
+    "minutes": 28,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 3,
+    "lines": [
+     "52",
+     "1"
+    ],
+    "minutes": 27,
+    "modes": [
+     "BUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 8,
+    "lines": [
+     "1"
+    ],
+    "minutes": 28,
+    "modes": [
+     "TRAM"
+    ],
     "transfers": 0
    }
   ],
