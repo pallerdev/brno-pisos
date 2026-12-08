@@ -4,8 +4,8 @@
  "failures": {},
  "last_digest": "2026-12-06",
  "llm": {
-  "count": 5,
-  "date": "2026-12-08"
+  "count": 1,
+  "date": "2026-12-09"
  },
  "pending": {
   "grupo": [
@@ -44,6 +44,15 @@
     },
     "title": "⚠️ pronájem bytu 4+kk 84 m²",
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-kralovopolska/6ac93df3171d5c3090041f39/"
+   },
+   {
+    "color": 15844367,
+    "description": "🏠 Piso entero 4+1 · 84 m² · iDNES\n💰 3 pers. × 11.000 · 4 pers. × 8.250 (total 33.000): 23.000 alquiler + 7.000 poplatky + ~3.000 energías (estimado)\n🚋 hlavní nádraží: 41 min · bus 50 → tranvía 8 · 13 min andando a la parada\n🛒 Můjobchod Potraviny Devítka · 538 m · ~9 min\n🧺 Lavadora: sí · 🛋️ Amueblado: sí\n📅 Libre desde 01.02.2027\n📍 Ubicación aproximada: tiempos y distancias orientativos\n❓ Preguntar: transporte 41 min (ubicación aproximada)\n📝 Se alquila un piso parcialmente amueblado de tipo 4+1 con 84 m² en la zona de Nový Lískovec, Brno, en la calle Svážná. El inmueble cuenta con cocina equipada, logia acristalada, trastero y conexión para lavadora. Está disponible a partir de febrero de 2027.",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ pronájem bytu 4+1 84 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno/6b184592e611b4c4ee05d70e/"
    }
   ],
   "yo": []
