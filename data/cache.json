@@ -34,6 +34,10 @@
    49.1998271,
    16.5984347
   ],
+  "hrnčířská, brno - ponava, brno": [
+   49.2108373,
+   16.60245
+  ],
   "koliště, brno - zábrdovice, brno": [
    49.1998566,
    16.6095533
@@ -3982,6 +3986,52 @@
      "TRAM"
     ],
     "transfers": 2
+   }
+  ],
+  "49.2110,16.6025>station": [
+   {
+    "first_walk_min": 1,
+    "lines": [
+     "1"
+    ],
+    "minutes": 18,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 1,
+    "lines": [
+     "1"
+    ],
+    "minutes": 18,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 1,
+    "lines": [
+     "1"
+    ],
+    "minutes": 18,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 1,
+    "lines": [
+     "1"
+    ],
+    "minutes": 18,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
    }
   ],
   "49.2120,16.6200>station": [

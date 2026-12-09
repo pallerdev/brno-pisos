@@ -4,7 +4,7 @@
  "failures": {},
  "last_digest": "2026-12-06",
  "llm": {
-  "count": 1,
+  "count": 2,
   "date": "2026-12-09"
  },
  "pending": {
@@ -53,6 +53,15 @@
     },
     "title": "⚠️ pronájem bytu 4+1 84 m²",
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno/6b184592e611b4c4ee05d70e/"
+   },
+   {
+    "color": 15844367,
+    "description": "🏠 Piso entero 3+1 · 75 m² · iDNES\n💰 3 pers. × 8.699 (total 26.095): 23.000 alquiler + 595 poplatky + ~2.500 energías (estimado)\n🚋 hlavní nádraží: 18 min · tranvía 1 directo · 1 min andando a la parada\n🛒 Albert · 138 m · ~3 min\n🧺 Lavadora: ? · 🛋️ Amueblado: ? · 🌳 Lužánky 618 m\n📅 Libre desde 15.12.2026\n📍 Ubicación aproximada: tiempos y distancias orientativos\n❓ Preguntar: lavadora no mencionada\n📝 Se alquila un amplio apartamento tipo mezonet 3+1 de 75 m² situado en la calle Hrnčířská, en la zona de Ponava, Brno. Es ideal para estudiantes debido a su proximidad a varias facultades universitarias y centros comerciales. Las condiciones incluyen pagos de servicios y suministros adicionales.",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ pronájem bytu 3+1 75 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-hrncirska/6b189acf339baae57f0443b2/"
    }
   ],
   "yo": []
