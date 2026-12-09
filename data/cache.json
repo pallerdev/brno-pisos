@@ -4540,6 +4540,52 @@
     "transfers": 0
    }
   ],
+  "49.2195,16.5105>station": [
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "1"
+    ],
+    "minutes": 40,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "1"
+    ],
+    "minutes": 40,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "1"
+    ],
+    "minutes": 40,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "1"
+    ],
+    "minutes": 40,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   }
+  ],
   "49.2200,16.5490>work": [
    {
     "first_walk_min": 2,
