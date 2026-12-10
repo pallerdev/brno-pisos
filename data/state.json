@@ -4,8 +4,8 @@
  "failures": {},
  "last_digest": "2026-12-06",
  "llm": {
-  "count": 2,
-  "date": "2026-12-09"
+  "count": 3,
+  "date": "2026-12-10"
  },
  "pending": {
   "grupo": [
@@ -62,6 +62,24 @@
     },
     "title": "⚠️ pronájem bytu 3+1 75 m²",
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-hrncirska/6b189acf339baae57f0443b2/"
+   },
+   {
+    "color": 15844367,
+    "description": "🏠 Piso entero · 12 m² · UlovDomov · con comisión\n💰 3 pers. × 3.167 · 4 pers. × 2.375 (total 9.500): 9.500 alquiler (energías incluidas)\n🚋 hlavní nádraží: 29 min · bus 52 → tranvía 1 · 2 min andando a la parada\n🛒 Albert · 542 m · ~9 min\n🧺 Lavadora: ? · 🛋️ Amueblado: sí\n📅 Libre desde 10.12.2026\n❓ Preguntar: disposición desconocida, lavadora no mencionada\n📝 Se ofrece una habitación individual de 12 m2 en alquiler ubicada en la calle Potocká, en la tranquila zona de Kohoutovice, Brno. El piso se comparte con hombres de mediana edad y la habitación incluye escritorio, cama y armario. El precio mensual incluye las energías, internet y limpieza de zonas c…",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ Pronájem pokoje 12 m2",
+    "url": "https://www.ulovdomov.cz/inzerat/pronajem-brno-kohoutovice-potocka-pokoj/5690514"
+   },
+   {
+    "color": 15844367,
+    "description": "🏠 Piso entero 3+1 · 109 m² · iDNES · con comisión\n💰 3 pers. × 4.967 (total 14.900): 12.000 alquiler + 400 poplatky + ~2.500 energías (estimado)\n🚋 hlavní nádraží: 17 min · tranvía 4 directo · 1 min andando a la parada\n🛒 Rapo · 335 m · ~6 min\n🧺 Lavadora: ? · 🛋️ Amueblado: sí\n❓ Preguntar: lavadora no mencionada\n📝 Se alquila un piso de tipo 3+1 y 109 m² situado en la calle Údolní, en el centro de Brno (Veveří). El inmueble está parcialmente amueblado y se encuentra disponible de forma inmediata, siendo apto tanto para estudiantes como para trabajadores.",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ pronájem bytu 3+1 109 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-udolni/6b1a601a88b24d2bbd08a75c/"
    }
   ],
   "yo": []
