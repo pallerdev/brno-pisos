@@ -65,6 +65,7 @@
    49.196233,
    16.584622
   ],
+  "město brno, staňkova, brno": null,
   "neumannova, brno - pisárky, brno": [
    49.1966973,
    16.575378
@@ -4557,6 +4558,104 @@
     "transfers": 0
    }
   ],
+  "49.2135,16.5805>station": [
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "3",
+     "4"
+    ],
+    "minutes": 31,
+    "modes": [
+     "TRAM",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "10"
+    ],
+    "minutes": 29,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 14,
+    "lines": [
+     "12"
+    ],
+    "minutes": 36,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "3",
+     "4"
+    ],
+    "minutes": 29,
+    "modes": [
+     "TRAM",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 5,
+    "lines": [
+     "34",
+     "9"
+    ],
+    "minutes": 29,
+    "modes": [
+     "TROLLEYBUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 14,
+    "lines": [
+     "12"
+    ],
+    "minutes": 36,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 14,
+    "lines": [
+     "12"
+    ],
+    "minutes": 36,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 5,
+    "lines": [
+     "36",
+     "4"
+    ],
+    "minutes": 31,
+    "modes": [
+     "TROLLEYBUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   }
+  ],
   "49.2135,16.5810>station": [
    {
     "first_walk_min": 3,
@@ -5585,6 +5684,104 @@
      "REGIONAL_RAIL"
     ],
     "transfers": 0
+   }
+  ],
+  "49.2475,16.5800>work": [
+   {
+    "first_walk_min": 2,
+    "lines": [
+     "1"
+    ],
+    "minutes": 37,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 2,
+    "lines": [
+     "1",
+     "9"
+    ],
+    "minutes": 30,
+    "modes": [
+     "TRAM",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 2,
+    "lines": [
+     "1"
+    ],
+    "minutes": 37,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 2,
+    "lines": [
+     "1",
+     "9"
+    ],
+    "minutes": 29,
+    "modes": [
+     "TRAM",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 2,
+    "lines": [
+     "1"
+    ],
+    "minutes": 37,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 2,
+    "lines": [
+     "1",
+     "9"
+    ],
+    "minutes": 30,
+    "modes": [
+     "TRAM",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 2,
+    "lines": [
+     "1"
+    ],
+    "minutes": 37,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 2,
+    "lines": [
+     "1",
+     "9"
+    ],
+    "minutes": 29,
+    "modes": [
+     "TRAM",
+     "TRAM"
+    ],
+    "transfers": 1
    }
   ],
   "49.2550,16.5735>station": [

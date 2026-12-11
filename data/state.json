@@ -5,7 +5,7 @@
  "last_digest": "2026-12-06",
  "llm": {
   "count": 3,
-  "date": "2026-12-10"
+  "date": "2026-12-11"
  },
  "pending": {
   "grupo": [
@@ -82,7 +82,26 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-udolni/6b1a601a88b24d2bbd08a75c/"
    }
   ],
-  "yo": []
+  "yo": [
+   {
+    "color": 15844367,
+    "description": "🏠 Habitación 5+kk · 14 m² · eSpolubydleni\n💰 7.500 CZK/mes en total: 7.500 alquiler (energías incluidas)\n🚋 oficina: sin calcular\n🛒 sin datos\n🧺 Lavadora: sí · 🛋️ Amueblado: sí\n📅 Libre desde 01.02.2027\n📍 Ubicación aproximada: tiempos y distancias orientativos\n❓ Preguntar: transporte sin calcular, ubicación desconocida: falta la calle\n📝 Se ofrece una habitacion individual en un piso compartido ubicado en la calle Staňkova, Brno, disponible a partir del 1 de febrero de 2027. La oferta esta dirigida exclusivamente a estudiantes o jovenes profesionales limpios y no fumadores. El precio incluye los servicios, la energia y el internet.",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ ⭐ Nabízím 1 místo 1L pokoj | Panelový byt 5+1(kk)",
+    "url": "https://www.espolubydleni.cz/podnajem-spolubydlici/556264-pronajem-panelovy-byt-mesto-brno-brno.htm"
+   },
+   {
+    "color": 15844367,
+    "description": "🏠 Piso entero 1+1 · Bazoš · sin comisión\n💰 10.000 CZK/mes en total: 9.000 alquiler + ~1.000 energías (estimado)\n🚋 oficina: 20 min · tren S3 → tranvía 9 · 8 min andando a la parada\n🛒 Albert · 215 m · ~4 min\n🧺 Lavadora: ? · 🛋️ Amueblado: sí\n📍 Ubicación aproximada: tiempos y distancias orientativos\n❓ Preguntar: falta confirmar la calle para comprobar si está en la zona buscada, lavadora no mencionada\n📝 Se alquila un apartamento reformado de tipo 1+1 en la zona de Židenice, Brno, ideal para parejas y con mascotas bienvenidas. El precio del alquiler es de 9000 CZK más gastos, sin depósito ni comisión de agencia.",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ Pronájem 1+1 Brno za 9000kč+ ink. bez kauce bez provize",
+    "url": "https://reality.bazos.cz/inzerat/227593355/pronajem-11-brno-za-9000kc-ink-bez-kauce-bez-provize.php"
+   }
+  ]
  },
  "revisar_last_id": "1575243588961566803",
  "revisar_retries": {},
