@@ -30,6 +30,10 @@
    49.2107124,
    16.5502187
   ],
+  "ečerova, brno - bystrc, brno": [
+   49.2207796,
+   16.5107192
+  ],
   "gorkého, brno - veveří, brno": [
    49.1998271,
    16.5984347
@@ -376,6 +380,85 @@
      "8"
     ],
     "minutes": 28,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   }
+  ],
+  "49.1720,16.5710>station": [
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "7"
+    ],
+    "minutes": 25,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "8"
+    ],
+    "minutes": 25,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "8"
+    ],
+    "minutes": 25,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "8"
+    ],
+    "minutes": 25,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "7"
+    ],
+    "minutes": 25,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "8"
+    ],
+    "minutes": 25,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "8"
+    ],
+    "minutes": 25,
     "modes": [
      "TRAM"
     ],
@@ -4989,6 +5072,41 @@
     "transfers": 0
    }
   ],
+  "49.2195,16.5045>station": [
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "1"
+    ],
+    "minutes": 43,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "1"
+    ],
+    "minutes": 43,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "1"
+    ],
+    "minutes": 43,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   }
+  ],
   "49.2195,16.5105>station": [
    {
     "first_walk_min": 4,
@@ -5144,6 +5262,52 @@
      "TRAM"
     ],
     "transfers": 1
+   }
+  ],
+  "49.2210,16.5105>station": [
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "1"
+    ],
+    "minutes": 42,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "1"
+    ],
+    "minutes": 42,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "1"
+    ],
+    "minutes": 42,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "1"
+    ],
+    "minutes": 42,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
    }
   ],
   "49.2210,16.5815>work": [
