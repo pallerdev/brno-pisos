@@ -4,11 +4,21 @@
  "failures": {},
  "last_digest": "2026-12-11",
  "llm": {
-  "count": 4,
-  "date": "2026-12-11"
+  "count": 2,
+  "date": "2026-12-12"
  },
  "pending": {
-  "grupo": [],
+  "grupo": [
+   {
+    "color": 15844367,
+    "description": "🏠 Piso entero 3+1 · 80 m² · UlovDomov · con comisión\n💰 3 pers. × 8.167 (total 24.500): 15.900 alquiler + 6.100 poplatky + ~2.500 energías (estimado)\n🚋 hlavní nádraží: 23 min · tranvía 5 → tranvía 7 · 3 min andando a la parada\n🛒 Potraviny.cz · 153 m · ~3 min\n🧺 Lavadora: ? · 🛋️ Amueblado: no\n📅 Fianza 45.000\n❓ Preguntar: lavadora no mencionada, sin amueblar\n📝 Se ofrece en alquiler un luminoso piso reformado de 3+1 y 80 m² situado en la calle Merhautova, en el barrio de Černá Pole, Brno. La vivienda se alquila sin amueblar, cuenta con balcón y está disponible de forma inmediata para un máximo de 2 personas sin animales.",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ Pronájem bytu 3+1 80 m2",
+    "url": "https://www.ulovdomov.cz/inzerat/pronajem-brno-cerna-pole-merhautova-3-1/5690729"
+   }
+  ],
   "yo": []
  },
  "revisar_last_id": "1575243588961566803",
