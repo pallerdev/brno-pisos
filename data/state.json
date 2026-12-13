@@ -4,8 +4,8 @@
  "failures": {},
  "last_digest": "2026-12-11",
  "llm": {
-  "count": 2,
-  "date": "2026-12-12"
+  "count": 1,
+  "date": "2026-12-13"
  },
  "pending": {
   "grupo": [
@@ -17,6 +17,15 @@
     },
     "title": "⚠️ Pronájem bytu 3+1 80 m2",
     "url": "https://www.ulovdomov.cz/inzerat/pronajem-brno-cerna-pole-merhautova-3-1/5690729"
+   },
+   {
+    "color": 15844367,
+    "description": "🏠 Piso entero 3+1 · 64 m² · iDNES\n💰 3 pers. × 11.167 (total 33.500): 27.500 alquiler + 3.500 poplatky + ~2.500 energías (estimado)\n🚋 hlavní nádraží: 26 min · tranvía 7 directo · 4 min andando a la parada\n🛒 Rynek · 129 m · ~3 min\n🧺 Lavadora: ? · 🛋️ Amueblado: sí\n❓ Preguntar: caro, solo si compensa, lavadora no mencionada\n📝 Se alquila un piso de tipo 3+1 y 64 metros cuadrados en una obra nueva en la calle Jemelkova, Brno - Starý Lískovec. El inmueble está parcialmente amueblado y cuenta con buenas conexiones de transporte público, siendo adecuado para estudiantes o trabajadores. Está disponible para entrar a vivir de…",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ pronájem bytu 3+1 64 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-jemelkova/6aeb28d676e19c9c1f0a405f/"
    }
   ],
   "yo": []
