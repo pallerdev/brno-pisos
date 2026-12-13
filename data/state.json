@@ -2,32 +2,13 @@
  "deliveries": {},
  "failure_alerted": {},
  "failures": {},
- "last_digest": "2026-12-11",
+ "last_digest": "2026-12-13",
  "llm": {
-  "count": 1,
+  "count": 2,
   "date": "2026-12-13"
  },
  "pending": {
-  "grupo": [
-   {
-    "color": 15844367,
-    "description": "🏠 Piso entero 3+1 · 80 m² · UlovDomov · con comisión\n💰 3 pers. × 8.167 (total 24.500): 15.900 alquiler + 6.100 poplatky + ~2.500 energías (estimado)\n🚋 hlavní nádraží: 23 min · tranvía 5 → tranvía 7 · 3 min andando a la parada\n🛒 Potraviny.cz · 153 m · ~3 min\n🧺 Lavadora: ? · 🛋️ Amueblado: no\n📅 Fianza 45.000\n❓ Preguntar: lavadora no mencionada, sin amueblar\n📝 Se ofrece en alquiler un luminoso piso reformado de 3+1 y 80 m² situado en la calle Merhautova, en el barrio de Černá Pole, Brno. La vivienda se alquila sin amueblar, cuenta con balcón y está disponible de forma inmediata para un máximo de 2 personas sin animales.",
-    "footer": {
-     "text": "Rutas: Transitous (transitous.org)"
-    },
-    "title": "⚠️ Pronájem bytu 3+1 80 m2",
-    "url": "https://www.ulovdomov.cz/inzerat/pronajem-brno-cerna-pole-merhautova-3-1/5690729"
-   },
-   {
-    "color": 15844367,
-    "description": "🏠 Piso entero 3+1 · 64 m² · iDNES\n💰 3 pers. × 11.167 (total 33.500): 27.500 alquiler + 3.500 poplatky + ~2.500 energías (estimado)\n🚋 hlavní nádraží: 26 min · tranvía 7 directo · 4 min andando a la parada\n🛒 Rynek · 129 m · ~3 min\n🧺 Lavadora: ? · 🛋️ Amueblado: sí\n❓ Preguntar: caro, solo si compensa, lavadora no mencionada\n📝 Se alquila un piso de tipo 3+1 y 64 metros cuadrados en una obra nueva en la calle Jemelkova, Brno - Starý Lískovec. El inmueble está parcialmente amueblado y cuenta con buenas conexiones de transporte público, siendo adecuado para estudiantes o trabajadores. Está disponible para entrar a vivir de…",
-    "footer": {
-     "text": "Rutas: Transitous (transitous.org)"
-    },
-    "title": "⚠️ pronájem bytu 3+1 64 m²",
-    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-jemelkova/6aeb28d676e19c9c1f0a405f/"
-   }
-  ],
+  "grupo": [],
   "yo": []
  },
  "revisar_last_id": "1575243588961566803",

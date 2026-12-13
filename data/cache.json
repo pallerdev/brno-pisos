@@ -65,6 +65,7 @@
    49.2456449,
    16.5862695
   ],
+  "líšeň, josefy faimonové, brno": null,
   "mahenova, brno - stránice, brno": [
    49.196233,
    16.584622
@@ -117,6 +118,10 @@
   "zábrdovice, tkalcovská, brno": null,
   "čejkovická, brno - židenice, brno": null,
   "černá pole, mathonova, brno": null,
+  "černá pole, černopolní, brno": [
+   49.2029974,
+   16.6184283
+  ],
   "štýřice, renneská třída, brno": null,
   "žebětín, bukova, brno": null,
   "židenice, mutěnická, brno": null,
@@ -3604,6 +3609,61 @@
     "modes": [
      "TRAM"
     ],
+    "transfers": 0
+   }
+  ],
+  "49.2030,16.6185>work": [
+   {
+    "first_walk_min": 1,
+    "lines": [
+     "9"
+    ],
+    "minutes": 16,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 1,
+    "lines": [
+     "5",
+     "67"
+    ],
+    "minutes": 17,
+    "modes": [
+     "TRAM",
+     "BUS"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 1,
+    "lines": [
+     "9"
+    ],
+    "minutes": 16,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 1,
+    "lines": [
+     "9"
+    ],
+    "minutes": 16,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 28,
+    "lines": [],
+    "minutes": 28,
+    "modes": [],
     "transfers": 0
    }
   ],
