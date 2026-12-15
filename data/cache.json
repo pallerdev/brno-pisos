@@ -1426,6 +1426,41 @@
     "transfers": 0
    }
   ],
+  "49.1840,16.6775>work": [
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "33"
+    ],
+    "minutes": 21,
+    "modes": [
+     "TROLLEYBUS"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "33"
+    ],
+    "minutes": 21,
+    "modes": [
+     "TROLLEYBUS"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "33"
+    ],
+    "minutes": 21,
+    "modes": [
+     "TROLLEYBUS"
+    ],
+    "transfers": 0
+   }
+  ],
   "49.1845,16.6185>work": [
    {
     "first_walk_min": 3,
@@ -3664,6 +3699,102 @@
     "lines": [],
     "minutes": 28,
     "modes": [],
+    "transfers": 0
+   }
+  ],
+  "49.2040,16.6635>station": [
+   {
+    "first_walk_min": 10,
+    "lines": [
+     "8"
+    ],
+    "minutes": 31,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 10,
+    "lines": [
+     "8"
+    ],
+    "minutes": 31,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 9,
+    "lines": [
+     "201",
+     "S2"
+    ],
+    "minutes": 26,
+    "modes": [
+     "BUS",
+     "REGIONAL_RAIL"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 10,
+    "lines": [
+     "10"
+    ],
+    "minutes": 32,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 10,
+    "lines": [
+     "8"
+    ],
+    "minutes": 31,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 5,
+    "lines": [
+     "25",
+     "201",
+     "S2"
+    ],
+    "minutes": 21,
+    "modes": [
+     "TROLLEYBUS",
+     "BUS",
+     "REGIONAL_RAIL"
+    ],
+    "transfers": 2
+   },
+   {
+    "first_walk_min": 10,
+    "lines": [
+     "8"
+    ],
+    "minutes": 31,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 10,
+    "lines": [
+     "8"
+    ],
+    "minutes": 31,
+    "modes": [
+     "TRAM"
+    ],
     "transfers": 0
    }
   ],

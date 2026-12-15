@@ -5,10 +5,20 @@
  "last_digest": "2026-12-13",
  "llm": {
   "count": 1,
-  "date": "2026-12-14"
+  "date": "2026-12-15"
  },
  "pending": {
-  "grupo": [],
+  "grupo": [
+   {
+    "color": 15844367,
+    "description": "🏠 Piso entero 3+1 · 72 m² · UlovDomov · con comisión\n💰 3 pers. × 9.567 (total 28.700): 20.700 alquiler + 5.500 poplatky + ~2.500 energías (estimado)\n🚋 hlavní nádraží: 21 min · trolebús 25 → bus 201 → tren S2 · 5 min andando a la parada\n🛒 Billa · 272 m · ~5 min\n🧺 Lavadora: sí · 🛋️ Amueblado: no\n📅 Libre desde 01.02.2027\n❓ Preguntar: sin amueblar\n📝 Se alquila un piso luminoso y espacioso de 3+1 y 72 m² situado en la calle Velkopavlovická, en la zona de Brno-Vinohrady. La vivienda se ofrece parcialmente amueblada, cuenta con balcón y excelentes vistas panorámicas de la ciudad. Estará disponible a partir del 1 de febrero de 2027.",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ Pronájem bytu 3+1 72 m2",
+    "url": "https://www.ulovdomov.cz/inzerat/pronajem-brno-zidenice-velkopavlovicka-3-1/5690860"
+   }
+  ],
   "yo": []
  },
  "revisar_last_id": "1575243588961566803",
