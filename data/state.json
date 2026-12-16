@@ -4,7 +4,7 @@
  "failures": {},
  "last_digest": "2026-12-13",
  "llm": {
-  "count": 4,
+  "count": 7,
   "date": "2026-12-16"
  },
  "pending": {
@@ -46,7 +46,35 @@
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-grohova/6b21452473417efa1601b861/"
    }
   ],
-  "yo": []
+  "yo": [
+   {
+    "color": 15844367,
+    "description": "🏠 Habitación 3+kk · 30 m² · eSpolubydleni\n💰 9.000 CZK/mes en total: 9.000 alquiler\n🚋 oficina: sin calcular\n🛒 sin datos\n🧺 Lavadora: sí · 🛋️ Amueblado: no\n📍 Ubicación aproximada: tiempos y distancias orientativos\n❓ Preguntar: transporte sin calcular, sin amueblar, ubicación desconocida: falta la calle\n📝 Se ofrece una habitacion individual en un piso compartido de 3 habitaciones ubicado en la calle Pekarska en Stare Brno. El piso es antiguo pero cuenta con electrodomesticos como lavadora e internet, siendo ideal para estudiantes o trabajadores.",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ Nabízím 1 místo 1L pokoj | Panelový byt 3+1(kk)",
+    "url": "https://www.espolubydleni.cz/podnajem-spolubydlici/556345-pronajem-panelovy-byt-3-1-stare-brno-brno.htm"
+   },
+   {
+    "color": 15844367,
+    "description": "🏠 Habitación 3+kk · 30 m² · eSpolubydleni\n💰 9.000 CZK/mes en total: 9.000 alquiler\n🚋 oficina: sin calcular\n🛒 sin datos\n🧺 Lavadora: sí · 🛋️ Amueblado: ?\n📍 Ubicación aproximada: tiempos y distancias orientativos\n❓ Preguntar: transporte sin calcular, ubicación desconocida: falta la calle\n📝 Hľadáme SÚRNE náhradu za spolubývajúceho do 3 izbového bytu na ulici Pekařská. Jediná podmienka je spoľahlivosť. Byt je starší, tento rok bude prebiehať renovácia koupelny a záchodu. Ideálny pre študentov, prípadne nenáročného pracujúceho . Izba je veľká, orientovaná do ulice Pekařská. Nepruchozí,…",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ Nabízím 1 místo 1L pokoj | Panelový byt 3+1(kk)",
+    "url": "https://www.espolubydleni.cz/podnajem-spolubydlici/556348-pronajem-panelovy-byt-3-1-stare-brno-brno.htm"
+   },
+   {
+    "color": 15844367,
+    "description": "🏠 Habitación 4+kk · 14 m² · eSpolubydleni\n💰 6.500 CZK/mes en total: 6.500 alquiler\n🚋 oficina: sin calcular\n🛒 sin datos\n🧺 Lavadora: sí · 🛋️ Amueblado: ?\n📍 Ubicación aproximada: tiempos y distancias orientativos\n❓ Preguntar: transporte sin calcular, ubicación desconocida: falta la calle\n📝 od 1.1.27 pokoj pro 1 studenta nebo mladý pracující byt je dispozičně dobře řešený . cena za pokoj cca 6500 Kč(dohodou ) vč. služeb a energií a internetu za měsíc Vratná jistina 12000 Kč. Všechny místnosti jsou neprůchozí a mají samostatné vstupy. Nabídka je pro čistotné studentky ČR a SR do 25-ti…",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ ⭐ Nabízím 1 místo 1L pokoj | Cihlový byt 4+1(kk)",
+    "url": "https://www.espolubydleni.cz/podnajem-spolubydlici/556343-pronajem-cihlovy-byt-4-1-mesto-brno-brno.htm"
+   }
+  ]
  },
  "revisar_last_id": "1575243588961566803",
  "revisar_retries": {},

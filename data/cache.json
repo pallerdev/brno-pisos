@@ -70,6 +70,7 @@
    49.196233,
    16.584622
   ],
+  "město brno, spolková, brno": null,
   "město brno, staňkova, brno": null,
   "město brno, vachova 6, brno": null,
   "neumannova, brno - pisárky, brno": [
@@ -93,6 +94,7 @@
    16.6687078
   ],
   "staré brno, pekařská 41, brno": null,
+  "staré brno, pekařská 420/41, brno": null,
   "stránice, lipová 5a, brno": null,
   "strž, brno - štýřice, brno": [
    49.1784054,
@@ -5890,6 +5892,78 @@
      "TRAM"
     ],
     "transfers": 0
+   }
+  ],
+  "49.2175,16.6220>work": [
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "9"
+    ],
+    "minutes": 28,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "9"
+    ],
+    "minutes": 28,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "7",
+     "67"
+    ],
+    "minutes": 28,
+    "modes": [
+     "TRAM",
+     "BUS"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "9"
+    ],
+    "minutes": 28,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "9"
+    ],
+    "minutes": 28,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 9,
+    "lines": [
+     "S3",
+     "8"
+    ],
+    "minutes": 27,
+    "modes": [
+     "REGIONAL_RAIL",
+     "TRAM"
+    ],
+    "transfers": 1
    }
   ],
   "49.2195,16.5045>station": [
