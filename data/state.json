@@ -2,79 +2,14 @@
  "deliveries": {},
  "failure_alerted": {},
  "failures": {},
- "last_digest": "2026-12-13",
+ "last_digest": "2026-12-16",
  "llm": {
   "count": 7,
   "date": "2026-12-16"
  },
  "pending": {
-  "grupo": [
-   {
-    "color": 15844367,
-    "description": "🏠 Piso entero 3+1 · 72 m² · UlovDomov · con comisión\n💰 3 pers. × 9.567 (total 28.700): 20.700 alquiler + 5.500 poplatky + ~2.500 energías (estimado)\n🚋 hlavní nádraží: 21 min · trolebús 25 → bus 201 → tren S2 · 5 min andando a la parada\n🛒 Billa · 272 m · ~5 min\n🧺 Lavadora: sí · 🛋️ Amueblado: no\n📅 Libre desde 01.02.2027\n❓ Preguntar: sin amueblar\n📝 Se alquila un piso luminoso y espacioso de 3+1 y 72 m² situado en la calle Velkopavlovická, en la zona de Brno-Vinohrady. La vivienda se ofrece parcialmente amueblada, cuenta con balcón y excelentes vistas panorámicas de la ciudad. Estará disponible a partir del 1 de febrero de 2027.",
-    "footer": {
-     "text": "Rutas: Transitous (transitous.org)"
-    },
-    "title": "⚠️ Pronájem bytu 3+1 72 m2",
-    "url": "https://www.ulovdomov.cz/inzerat/pronajem-brno-zidenice-velkopavlovicka-3-1/5690860"
-   },
-   {
-    "color": 15844367,
-    "description": "🏠 Piso entero 3+1 · 66 m² · Bezrealitky · sin comisión\n💰 3 pers. × 10.167 (total 30.500): 26.500 alquiler + 4.000 poplatky (energías incluidas)\n🚋 hlavní nádraží: 13 min · tren S3 directo · 7 min andando a la parada\n🛒 Kaufland · 332 m · ~6 min\n🧺 Lavadora: ? · 🛋️ Amueblado: sí\n📅 Libre desde 01.02.2027 · Fianza 20.000\n❓ Preguntar: lavadora no mencionada\n📝 Se alquila luminoso apartamento de 3+1 (66 m²) completamente reformado en la zona de Židenice, Brno, en la calle Kosmákova. Es ideal para una pareja trabajadora o una familia pequeña que busque una estancia a largo plazo sin comisión de agencia. El piso cuenta con cocina equipada y opción de acorda…",
-    "footer": {
-     "text": "Rutas: Transitous (transitous.org)"
-    },
-    "title": "⚠️ Pronájem bytu 3+1 66 m², Kosmákova, Brno",
-    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1099684-nabidka-pronajem-bytu-kosmakova-brno"
-   },
-   {
-    "color": 15844367,
-    "description": "🏠 Piso entero · 78 m² · UlovDomov · con comisión\n💰 3 pers. × 4.100 · 4 pers. × 3.075 (total 12.300): 8.500 alquiler + 1.300 poplatky + ~2.500 energías (estimado)\n🚋 hlavní nádraží: 30 min · bus 161 → bus 403 → tren S4 · 5 min andando a la parada\n🛒 Můjobchod Potraviny Devítka · 2 m · ~1 min\n🧺 Lavadora: sí · 🛋️ Amueblado: sí\n📅 Libre desde 01.02.2027\n❓ Preguntar: disposición desconocida\n📝 Se ofrece el alquiler de una habitación amueblada en un piso compartido de 78 m² ubicado en la zona de Nový Lískovec, Brno. El inmueble cuenta con una excelente ubicación cerca del Campus Brno y el hospital de Bohunice, siendo ideal para estudiantes o jóvenes profesionales. El piso dispone de zonas…",
-    "footer": {
-     "text": "Rutas: Transitous (transitous.org)"
-    },
-    "title": "⚠️ Pronájem pokoje 78 m2",
-    "url": "https://www.ulovdomov.cz/inzerat/pronajem-brno-novy-liskovec-svazna-pokoj/5690986"
-   },
-   {
-    "color": 15844367,
-    "description": "🏠 Piso entero 3+1 · 77 m² · iDNES · con comisión\n💰 3 pers. × 10.422 (total 31.266): 23.900 alquiler + 4.866 poplatky + ~2.500 energías (estimado)\n🚋 hlavní nádraží: 18 min · tranvía 12 directo · 3 min andando a la parada\n🛒 Rapo · 200 m · ~4 min\n🧺 Lavadora: ? · 🛋️ Amueblado: no\n📅 Libre desde 01.02.2027\n❓ Preguntar: lavadora no mencionada, sin amueblar\n📝 Se alquila un piso de 3+1 y 77 m² en la calle Grohova, en la zona de Veveří, Brno. El piso se ofrece sin amueblar y estará disponible a partir de febrero de 2027. Las energías (luz y gas) se pagan aparte y se requiere un depósito.",
-    "footer": {
-     "text": "Rutas: Transitous (transitous.org)"
-    },
-    "title": "⚠️ pronájem bytu 3+1 77 m²",
-    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-grohova/6b21452473417efa1601b861/"
-   }
-  ],
-  "yo": [
-   {
-    "color": 15844367,
-    "description": "🏠 Habitación 3+kk · 30 m² · eSpolubydleni\n💰 9.000 CZK/mes en total: 9.000 alquiler\n🚋 oficina: sin calcular\n🛒 sin datos\n🧺 Lavadora: sí · 🛋️ Amueblado: no\n📍 Ubicación aproximada: tiempos y distancias orientativos\n❓ Preguntar: transporte sin calcular, sin amueblar, ubicación desconocida: falta la calle\n📝 Se ofrece una habitacion individual en un piso compartido de 3 habitaciones ubicado en la calle Pekarska en Stare Brno. El piso es antiguo pero cuenta con electrodomesticos como lavadora e internet, siendo ideal para estudiantes o trabajadores.",
-    "footer": {
-     "text": "Rutas: Transitous (transitous.org)"
-    },
-    "title": "⚠️ Nabízím 1 místo 1L pokoj | Panelový byt 3+1(kk)",
-    "url": "https://www.espolubydleni.cz/podnajem-spolubydlici/556345-pronajem-panelovy-byt-3-1-stare-brno-brno.htm"
-   },
-   {
-    "color": 15844367,
-    "description": "🏠 Habitación 3+kk · 30 m² · eSpolubydleni\n💰 9.000 CZK/mes en total: 9.000 alquiler\n🚋 oficina: sin calcular\n🛒 sin datos\n🧺 Lavadora: sí · 🛋️ Amueblado: ?\n📍 Ubicación aproximada: tiempos y distancias orientativos\n❓ Preguntar: transporte sin calcular, ubicación desconocida: falta la calle\n📝 Hľadáme SÚRNE náhradu za spolubývajúceho do 3 izbového bytu na ulici Pekařská. Jediná podmienka je spoľahlivosť. Byt je starší, tento rok bude prebiehať renovácia koupelny a záchodu. Ideálny pre študentov, prípadne nenáročného pracujúceho . Izba je veľká, orientovaná do ulice Pekařská. Nepruchozí,…",
-    "footer": {
-     "text": "Rutas: Transitous (transitous.org)"
-    },
-    "title": "⚠️ Nabízím 1 místo 1L pokoj | Panelový byt 3+1(kk)",
-    "url": "https://www.espolubydleni.cz/podnajem-spolubydlici/556348-pronajem-panelovy-byt-3-1-stare-brno-brno.htm"
-   },
-   {
-    "color": 15844367,
-    "description": "🏠 Habitación 4+kk · 14 m² · eSpolubydleni\n💰 6.500 CZK/mes en total: 6.500 alquiler\n🚋 oficina: sin calcular\n🛒 sin datos\n🧺 Lavadora: sí · 🛋️ Amueblado: ?\n📍 Ubicación aproximada: tiempos y distancias orientativos\n❓ Preguntar: transporte sin calcular, ubicación desconocida: falta la calle\n📝 od 1.1.27 pokoj pro 1 studenta nebo mladý pracující byt je dispozičně dobře řešený . cena za pokoj cca 6500 Kč(dohodou ) vč. služeb a energií a internetu za měsíc Vratná jistina 12000 Kč. Všechny místnosti jsou neprůchozí a mají samostatné vstupy. Nabídka je pro čistotné studentky ČR a SR do 25-ti…",
-    "footer": {
-     "text": "Rutas: Transitous (transitous.org)"
-    },
-    "title": "⚠️ ⭐ Nabízím 1 místo 1L pokoj | Cihlový byt 4+1(kk)",
-    "url": "https://www.espolubydleni.cz/podnajem-spolubydlici/556343-pronajem-cihlovy-byt-4-1-mesto-brno-brno.htm"
-   }
-  ]
+  "grupo": [],
+  "yo": []
  },
  "revisar_last_id": "1575243588961566803",
  "revisar_retries": {},

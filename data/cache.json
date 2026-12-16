@@ -6313,6 +6313,138 @@
     "transfers": 1
    }
   ],
+  "49.2295,16.6320>work": [
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "66",
+     "9"
+    ],
+    "minutes": 33,
+    "modes": [
+     "BUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "66",
+     "S3",
+     "9"
+    ],
+    "minutes": 29,
+    "modes": [
+     "BUS",
+     "REGIONAL_RAIL",
+     "TRAM"
+    ],
+    "transfers": 2
+   },
+   {
+    "first_walk_min": 13,
+    "lines": [
+     "9"
+    ],
+    "minutes": 37,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "46",
+     "9"
+    ],
+    "minutes": 34,
+    "modes": [
+     "BUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "46",
+     "7",
+     "67"
+    ],
+    "minutes": 31,
+    "modes": [
+     "BUS",
+     "TRAM",
+     "BUS"
+    ],
+    "transfers": 2
+   },
+   {
+    "first_walk_min": 13,
+    "lines": [
+     "9"
+    ],
+    "minutes": 37,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "66",
+     "9"
+    ],
+    "minutes": 33,
+    "modes": [
+     "BUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 13,
+    "lines": [
+     "9"
+    ],
+    "minutes": 37,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "46",
+     "9"
+    ],
+    "minutes": 34,
+    "modes": [
+     "BUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "46",
+     "S3",
+     "8"
+    ],
+    "minutes": 27,
+    "modes": [
+     "BUS",
+     "REGIONAL_RAIL",
+     "TRAM"
+    ],
+    "transfers": 2
+   }
+  ],
   "49.2300,16.5900>station": [
    {
     "first_walk_min": 4,
