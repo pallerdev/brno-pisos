@@ -435,6 +435,85 @@
     "transfers": 1
    }
   ],
+  "49.1705,16.5635>station": [
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "7"
+    ],
+    "minutes": 25,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "8"
+    ],
+    "minutes": 25,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "8"
+    ],
+    "minutes": 25,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "8"
+    ],
+    "minutes": 25,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "7"
+    ],
+    "minutes": 25,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "8"
+    ],
+    "minutes": 25,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "8"
+    ],
+    "minutes": 25,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   }
+  ],
   "49.1710,16.5605>work": [
    {
     "first_walk_min": 10,

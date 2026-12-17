@@ -4,11 +4,21 @@
  "failures": {},
  "last_digest": "2026-12-16",
  "llm": {
-  "count": 7,
-  "date": "2026-12-16"
+  "count": 1,
+  "date": "2026-12-17"
  },
  "pending": {
-  "grupo": [],
+  "grupo": [
+   {
+    "color": 15844367,
+    "description": "🏠 Piso entero 3+1 · 68 m² · Bezrealitky · sin comisión\n💰 3 pers. × 10.100 (total 30.300): 22.000 alquiler + 5.800 poplatky + ~2.500 energías (estimado)\n🚋 hlavní nádraží: 25 min · tranvía 7 directo · 6 min andando a la parada\n🛒 Albert · 337 m · ~6 min\n🧺 Lavadora: ? · 🛋️ Amueblado: sí\n📅 Libre desde 16.12.2026 · Fianza 30.000\n❓ Preguntar: habitación de paso (průchozí), lavadora no mencionada\n📝 Se alquila piso de 3+1 habitaciones y 68 m² en la planta baja de un edificio en Starý Lískovec, Brno. El piso se encuentra en buen estado y está parcialmente amueblado, ofreciendo además una logia acristalada y un trastero. Está disponible para alquiler de larga duración y el precio es negociable c…",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ Pronájem bytu 3+1 68 m², Vltavská, Brno",
+    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1100058-nabidka-pronajem-bytu-vltavska-brno"
+   }
+  ],
   "yo": []
  },
  "revisar_last_id": "1575243588961566803",
