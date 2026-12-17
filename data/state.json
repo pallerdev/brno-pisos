@@ -2,32 +2,13 @@
  "deliveries": {},
  "failure_alerted": {},
  "failures": {},
- "last_digest": "2026-12-16",
+ "last_digest": "2026-12-17",
  "llm": {
-  "count": 3,
+  "count": 4,
   "date": "2026-12-17"
  },
  "pending": {
-  "grupo": [
-   {
-    "color": 15844367,
-    "description": "🏠 Piso entero 3+1 · 68 m² · Bezrealitky · sin comisión\n💰 3 pers. × 10.100 (total 30.300): 22.000 alquiler + 5.800 poplatky + ~2.500 energías (estimado)\n🚋 hlavní nádraží: 25 min · tranvía 7 directo · 6 min andando a la parada\n🛒 Albert · 337 m · ~6 min\n🧺 Lavadora: ? · 🛋️ Amueblado: sí\n📅 Libre desde 16.12.2026 · Fianza 30.000\n❓ Preguntar: habitación de paso (průchozí), lavadora no mencionada\n📝 Se alquila piso de 3+1 habitaciones y 68 m² en la planta baja de un edificio en Starý Lískovec, Brno. El piso se encuentra en buen estado y está parcialmente amueblado, ofreciendo además una logia acristalada y un trastero. Está disponible para alquiler de larga duración y el precio es negociable c…",
-    "footer": {
-     "text": "Rutas: Transitous (transitous.org)"
-    },
-    "title": "⚠️ Pronájem bytu 3+1 68 m², Vltavská, Brno",
-    "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1100058-nabidka-pronajem-bytu-vltavska-brno"
-   },
-   {
-    "color": 15844367,
-    "description": "🏠 Piso entero 5+kk · 160 m² · UlovDomov · con comisión\n💰 3 pers. × 15.000 · 4 pers. × 11.250 (total 45.000): 42.000 alquiler + ~3.000 energías (estimado)\n🚋 hlavní nádraží: 24 min · tranvía 9 directo · 5 min andando a la parada\n🛒 Obchod pro tebe · 261 m · ~5 min\n🧺 Lavadora: ? · 🛋️ Amueblado: no · 🌳 Lužánky 628 m\n📅 Libre desde 04.01.2027\n❓ Preguntar: caro, solo si compensa, lavadora no mencionada, sin amueblar\n📝 Ve výhradním zastoupení majitele nabízíme k pronájmu prostory o velikosti 5+kk v žádané lokalitě Černá Pole, v těsné blízkosti vily Tugendhat, na ulici Černopolní, Arnoldova vila. Jedná se o byt 5+kk, ideální propojení bydlení a podnikání, sídlo firmy , arch. kancelář, advokátní kancelář a podobná…",
-    "footer": {
-     "text": "Rutas: Transitous (transitous.org)"
-    },
-    "title": "⚠️ Pronájem bytu 5+kk 160 m2",
-    "url": "https://www.ulovdomov.cz/inzerat/pronajem-brno-cerna-pole-cernopolni-5-kk/5691249"
-   }
-  ],
+  "grupo": [],
   "yo": []
  },
  "revisar_last_id": "1575243588961566803",
