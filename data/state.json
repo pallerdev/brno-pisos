@@ -4,7 +4,7 @@
  "failures": {},
  "last_digest": "2026-12-16",
  "llm": {
-  "count": 1,
+  "count": 3,
   "date": "2026-12-17"
  },
  "pending": {
@@ -17,6 +17,15 @@
     },
     "title": "⚠️ Pronájem bytu 3+1 68 m², Vltavská, Brno",
     "url": "https://www.bezrealitky.cz/nemovitosti-byty-domy/1100058-nabidka-pronajem-bytu-vltavska-brno"
+   },
+   {
+    "color": 15844367,
+    "description": "🏠 Piso entero 5+kk · 160 m² · UlovDomov · con comisión\n💰 3 pers. × 15.000 · 4 pers. × 11.250 (total 45.000): 42.000 alquiler + ~3.000 energías (estimado)\n🚋 hlavní nádraží: 24 min · tranvía 9 directo · 5 min andando a la parada\n🛒 Obchod pro tebe · 261 m · ~5 min\n🧺 Lavadora: ? · 🛋️ Amueblado: no · 🌳 Lužánky 628 m\n📅 Libre desde 04.01.2027\n❓ Preguntar: caro, solo si compensa, lavadora no mencionada, sin amueblar\n📝 Ve výhradním zastoupení majitele nabízíme k pronájmu prostory o velikosti 5+kk v žádané lokalitě Černá Pole, v těsné blízkosti vily Tugendhat, na ulici Černopolní, Arnoldova vila. Jedná se o byt 5+kk, ideální propojení bydlení a podnikání, sídlo firmy , arch. kancelář, advokátní kancelář a podobná…",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ Pronájem bytu 5+kk 160 m2",
+    "url": "https://www.ulovdomov.cz/inzerat/pronajem-brno-cerna-pole-cernopolni-5-kk/5691249"
    }
   ],
   "yo": []
