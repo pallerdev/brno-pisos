@@ -7897,6 +7897,90 @@
     "transfers": 2
    }
   ],
+  "49.2860,16.6315>station": [
+   {
+    "first_walk_min": 2,
+    "lines": [
+     "57",
+     "S3"
+    ],
+    "minutes": 39,
+    "modes": [
+     "BUS",
+     "REGIONAL_RAIL"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 2,
+    "lines": [
+     "57",
+     "9"
+    ],
+    "minutes": 47,
+    "modes": [
+     "BUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 2,
+    "lines": [
+     "57",
+     "9"
+    ],
+    "minutes": 50,
+    "modes": [
+     "BUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   }
+  ],
+  "49.2860,16.6315>work": [
+   {
+    "first_walk_min": 2,
+    "lines": [
+     "57",
+     "9"
+    ],
+    "minutes": 49,
+    "modes": [
+     "BUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 2,
+    "lines": [
+     "57",
+     "S3",
+     "8"
+    ],
+    "minutes": 46,
+    "modes": [
+     "BUS",
+     "REGIONAL_RAIL",
+     "TRAM"
+    ],
+    "transfers": 2
+   },
+   {
+    "first_walk_min": 2,
+    "lines": [
+     "57",
+     "9"
+    ],
+    "minutes": 46,
+    "modes": [
+     "BUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   }
+  ],
   "49.2930,16.5430>station": [
    {
     "first_walk_min": 13,
