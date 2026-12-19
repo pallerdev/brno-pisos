@@ -2,23 +2,13 @@
  "deliveries": {},
  "failure_alerted": {},
  "failures": {},
- "last_digest": "2026-12-17",
+ "last_digest": "2026-12-19",
  "llm": {
   "count": 1,
   "date": "2026-12-19"
  },
  "pending": {
-  "grupo": [
-   {
-    "color": 15844367,
-    "description": "🏠 Piso entero 3+1 · Bazoš · con comisión\n💰 3 pers. × 10.167 (total 30.500): 22.000 alquiler + 6.000 poplatky + ~2.500 energías (estimado)\n🚋 hlavní nádraží: 25 min · tranvía 7 directo · 7 min andando a la parada\n🛒 Billa · 198 m · ~4 min\n🧺 Lavadora: ? · 🛋️ Amueblado: no\n📍 Ubicación aproximada: tiempos y distancias orientativos\n❓ Preguntar: lavadora no mencionada, sin amueblar\n📝 Se ofrece en alquiler un piso de disposición 3+1 en la calle Vltavská, en la zona de Starý Lískovec, Brno. El apartamento está sin amueblar, cuenta con tres habitaciones independientes, una logia acristalada y trastero, y está bien comunicado cerca del centro y del centro comercial Campus Square.",
-    "footer": {
-     "text": "Rutas: Transitous (transitous.org)"
-    },
-    "title": "⚠️ Pronájem bytu 3+1 ul. Vltavská, Brno, ev.č. 40150",
-    "url": "https://reality.bazos.cz/inzerat/227631918/pronajem-bytu-31-ul-vltavska-brno-evc-40150.php"
-   }
-  ],
+  "grupo": [],
   "yo": []
  },
  "revisar_last_id": "1575243588961566803",

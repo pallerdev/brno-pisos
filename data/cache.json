@@ -42,6 +42,10 @@
    49.2108373,
    16.60245
   ],
+  "josefy faimonové, brno - líšeň, brno": [
+   49.2049223,
+   16.6813175
+  ],
   "koliště, brno - zábrdovice, brno": [
    49.1998566,
    16.6095533
@@ -4723,6 +4727,54 @@
      "8"
     ],
     "minutes": 28,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   }
+  ],
+  "49.2050,16.6815>station": [
+   {
+    "first_walk_min": 11,
+    "lines": [
+     "8"
+    ],
+    "minutes": 34,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 5,
+    "lines": [
+     "25",
+     "8"
+    ],
+    "minutes": 31,
+    "modes": [
+     "TROLLEYBUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 11,
+    "lines": [
+     "8"
+    ],
+    "minutes": 34,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 11,
+    "lines": [
+     "8"
+    ],
+    "minutes": 34,
     "modes": [
      "TRAM"
     ],
