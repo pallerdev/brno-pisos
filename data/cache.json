@@ -219,6 +219,63 @@
     "transfers": 0
    }
   ],
+  "49.1670,16.5765>station": [
+   {
+    "first_walk_min": 9,
+    "lines": [
+     "7"
+    ],
+    "minutes": 27,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 9,
+    "lines": [
+     "8"
+    ],
+    "minutes": 27,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 9,
+    "lines": [
+     "8"
+    ],
+    "minutes": 27,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 9,
+    "lines": [
+     "7"
+    ],
+    "minutes": 27,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 9,
+    "lines": [
+     "8"
+    ],
+    "minutes": 27,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   }
+  ],
   "49.1675,16.5565>station": [
    {
     "first_walk_min": 4,
@@ -6279,6 +6336,78 @@
      "TRAM"
     ],
     "transfers": 1
+   }
+  ],
+  "49.2140,16.5950>station": [
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "12"
+    ],
+    "minutes": 26,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 9,
+    "lines": [
+     "1"
+    ],
+    "minutes": 27,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "36",
+     "9"
+    ],
+    "minutes": 27,
+    "modes": [
+     "TROLLEYBUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "12"
+    ],
+    "minutes": 26,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "34",
+     "9"
+    ],
+    "minutes": 28,
+    "modes": [
+     "TROLLEYBUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "12"
+    ],
+    "minutes": 26,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
    }
   ],
   "49.2150,16.5700>station": [

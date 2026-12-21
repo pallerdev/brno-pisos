@@ -4,11 +4,21 @@
  "failures": {},
  "last_digest": "2026-12-20",
  "llm": {
-  "count": 1,
-  "date": "2026-12-19"
+  "count": 3,
+  "date": "2026-12-21"
  },
  "pending": {
-  "grupo": [],
+  "grupo": [
+   {
+    "color": 15844367,
+    "description": "🏠 Piso entero · 13 m² · UlovDomov · con comisión\n💰 3 pers. × 4.000 · 4 pers. × 3.000 (total 12.000): 12.000 alquiler (energías incluidas)\n🚋 hlavní nádraží: 27 min · tranvía 7 directo · 9 min andando a la parada\n🛒 Billa · 387 m · ~7 min\n🧺 Lavadora: sí · 🛋️ Amueblado: sí\n📅 Libre desde 01.03.2027\n❓ Preguntar: disposición desconocida\n📝 Se alquila una habitación de 13 m2 para 2 personas en un piso compartido de 3+1 ubicado en Brno - Bohunice, con excelente acceso al transporte público y servicios cercanos como el Campus Square y el hospital FN Bohunice. La habitación se ofrece completamente amueblada y el piso cuenta con zonas com…",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ Pronájem pokoje 13 m2",
+    "url": "https://www.ulovdomov.cz/inzerat/pronajem-brno-bohunice-spodni-pokoj/5691506"
+   }
+  ],
   "yo": []
  },
  "revisar_last_id": "1575243588961566803",
