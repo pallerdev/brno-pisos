@@ -4,11 +4,30 @@
  "failures": {},
  "last_digest": "2026-12-21",
  "llm": {
-  "count": 3,
-  "date": "2026-12-21"
+  "count": 5,
+  "date": "2026-12-22"
  },
  "pending": {
-  "grupo": [],
+  "grupo": [
+   {
+    "color": 15844367,
+    "description": "🏠 Piso entero 4+1 · 78 m² · UlovDomov · con comisión\n💰 3 pers. × 10.379 · 4 pers. × 7.784 (total 31.136): 27.500 alquiler + 3.636 poplatky (energías incluidas)\n🚋 hlavní nádraží: 30 min · bus 161 → bus 403 → tren S4 · 5 min andando a la parada\n🛒 Můjobchod Potraviny Devítka · 38 m · ~1 min\n🧺 Lavadora: ? · 🛋️ Amueblado: no\n📅 Libre desde 22.12.2026\n❓ Preguntar: lavadora no mencionada, sin amueblar\n📝 Se alquila luminoso piso de 4+1 y 78 m² situado en la calle Svážná, en la zona de Nový Lískovec, Brno. El inmueble cuenta con balcón, aire acondicionado y se ofrece sin amueblar. Está disponible para entrar a vivir de inmediato y los costes de vivienda incluyen la electricidad.",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ Pronájem bytu 4+1 78 m2",
+    "url": "https://www.ulovdomov.cz/inzerat/pronajem-brno-novy-liskovec-svazna-4-1/5691599"
+   },
+   {
+    "color": 15844367,
+    "description": "🏠 Piso entero 4+1 · 78 m² · iDNES\n💰 3 pers. × 10.167 · 4 pers. × 7.625 (total 30.500): 27.500 alquiler + ~3.000 energías (estimado)\n🚋 hlavní nádraží: 28 min · bus 161 → bus 403 → tren S4 · 3 min andando a la parada\n🛒 Můjobchod Potraviny Devítka · 141 m · ~3 min\n🧺 Lavadora: ? · 🛋️ Amueblado: no\n📍 Ubicación aproximada: tiempos y distancias orientativos\n❓ Preguntar: lavadora no mencionada, sin amueblar\n📝 Pronájem bytu 4+1 s balkonem, Svážná, Nový Lískovec, 27 500 Kč/měs., 78 m² K dlouhodobému podnájmu nabízíme světlý byt 4+1 o výměře 78 m² na ulici Svážná v Brně – Novém Lískovci. Z klimatizovaného obývacího pokoje o velikosti 20 m² se vychází na balkon o ploše 5,6 m². Byt se nachází ve 2. nadzemním…",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ pronájem bytu 4+1 78 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-svazna/6b2a2b73f87bf2ac970af68a/"
+   }
+  ],
   "yo": []
  },
  "revisar_last_id": "1575243588961566803",
