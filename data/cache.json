@@ -139,6 +139,10 @@
   ],
   "štýřice, havlenova, brno": null,
   "štýřice, renneská třída, brno": null,
+  "žabovřesky, vychodilova, brno": [
+   49.2200873,
+   16.5710745
+  ],
   "žebětín, bukova, brno": null,
   "židenice, mutěnická, brno": null,
   "židenice, táborská, brno": [
@@ -5971,6 +5975,54 @@
     "transfers": 0
    }
   ],
+  "49.2115,16.6775>station": [
+   {
+    "first_walk_min": 13,
+    "lines": [
+     "201",
+     "S2"
+    ],
+    "minutes": 32,
+    "modes": [
+     "BUS",
+     "REGIONAL_RAIL"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "8"
+    ],
+    "minutes": 30,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "8"
+    ],
+    "minutes": 30,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "8"
+    ],
+    "minutes": 30,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   }
+  ],
   "49.2120,16.6200>station": [
    {
     "first_walk_min": 5,
@@ -6996,6 +7048,129 @@
      "TRAM"
     ],
     "transfers": 1
+   }
+  ],
+  "49.2200,16.5710>work": [
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "67"
+    ],
+    "minutes": 37,
+    "modes": [
+     "BUS"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "67",
+     "12",
+     "8"
+    ],
+    "minutes": 35,
+    "modes": [
+     "BUS",
+     "TRAM",
+     "TRAM"
+    ],
+    "transfers": 2
+   },
+   {
+    "first_walk_min": 2,
+    "lines": [
+     "34",
+     "9"
+    ],
+    "minutes": 31,
+    "modes": [
+     "TROLLEYBUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "84",
+     "1"
+    ],
+    "minutes": 41,
+    "modes": [
+     "BUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "84",
+     "1",
+     "9"
+    ],
+    "minutes": 36,
+    "modes": [
+     "BUS",
+     "TRAM",
+     "TRAM"
+    ],
+    "transfers": 2
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "36",
+     "9"
+    ],
+    "minutes": 38,
+    "modes": [
+     "TROLLEYBUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "36",
+     "12",
+     "8"
+    ],
+    "minutes": 35,
+    "modes": [
+     "TROLLEYBUS",
+     "TRAM",
+     "TRAM"
+    ],
+    "transfers": 2
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "67"
+    ],
+    "minutes": 37,
+    "modes": [
+     "BUS"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "67",
+     "1",
+     "9"
+    ],
+    "minutes": 36,
+    "modes": [
+     "BUS",
+     "TRAM",
+     "TRAM"
+    ],
+    "transfers": 2
    }
   ],
   "49.2210,16.5105>station": [
