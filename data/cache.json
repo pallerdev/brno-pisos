@@ -52,6 +52,7 @@
   ],
   "komín, branka 358/57, brno": null,
   "královo pole, slovinská, brno": null,
+  "královo pole, staňkova, brno": null,
   "královo pole, vackova, brno": null,
   "kubešova, brno - královo pole, brno": [
    49.2299661,
@@ -77,6 +78,10 @@
   "město brno, spolková, brno": null,
   "město brno, staňkova, brno": null,
   "město brno, vachova 6, brno": null,
+  "město brno, čechyňská, brno": [
+   49.1891337,
+   16.6212547
+  ],
   "neumannova, brno - pisárky, brno": [
    49.1966973,
    16.575378
@@ -2197,6 +2202,15 @@
     "first_walk_min": 19,
     "lines": [],
     "minutes": 19,
+    "modes": [],
+    "transfers": 0
+   }
+  ],
+  "49.1890,16.6215>work": [
+   {
+    "first_walk_min": 4,
+    "lines": [],
+    "minutes": 4,
     "modes": [],
     "transfers": 0
    }

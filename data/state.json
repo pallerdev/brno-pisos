@@ -4,12 +4,22 @@
  "failures": {},
  "last_digest": "2026-12-22",
  "llm": {
-  "count": 6,
-  "date": "2026-12-22"
+  "count": 1,
+  "date": "2026-12-23"
  },
  "pending": {
   "grupo": [],
-  "yo": []
+  "yo": [
+   {
+    "color": 15844367,
+    "description": "🏠 Habitación 5+kk · 14 m² · eSpolubydleni\n💰 7.400 CZK/mes en total: 7.400 alquiler (energías incluidas)\n🚋 oficina: sin calcular\n🛒 sin datos\n🧺 Lavadora: sí · 🛋️ Amueblado: sí\n📅 Libre desde 01.02.2027\n📍 Ubicación aproximada: tiempos y distancias orientativos\n❓ Preguntar: transporte sin calcular, ubicación desconocida: falta la calle\n📝 Se ofrece una habitacion individual en un piso compartido (5+1) ubicado en la zona de Kralovo Pole, Stankova, Brno. Disponible a partir del 1 de febrero de 2027, exclusivamente para estudiantes o jovenes profesionales limpios y no fumadores. El precio incluye servicios, energia e internet, requirie…",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ ⭐ Nabízím 1 místo 1L pokoj | Cihlový byt 5+1(kk)",
+    "url": "https://www.espolubydleni.cz/podnajem-spolubydlici/556457-pronajem-cihlovy-byt-kralovo-pole-brno.htm"
+   }
+  ]
  },
  "revisar_last_id": "1575243588961566803",
  "revisar_retries": {},
