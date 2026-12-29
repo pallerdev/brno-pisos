@@ -5,10 +5,20 @@
  "last_digest": "2026-12-28",
  "llm": {
   "count": 2,
-  "date": "2026-12-28"
+  "date": "2026-12-29"
  },
  "pending": {
-  "grupo": [],
+  "grupo": [
+   {
+    "color": 15844367,
+    "description": "🏠 Piso entero 3+1 · 70 m² · UlovDomov · con comisión\n💰 3 pers. × 11.100 (total 33.300): 25.500 alquiler + 5.300 poplatky + ~2.500 energías (estimado)\n🚋 hlavní nádraží: 23 min · bus 201 → tren S2 · 8 min andando a la parada\n🛒 Albert · 203 m · ~4 min\n🧺 Lavadora: sí · 🛋️ Amueblado: sí\n📅 Libre desde 01.02.2027\n❓ Preguntar: caro, solo si compensa\n📝 Se alquila un amplio y luminoso piso de tipo 3+1 y 70 metros cuadrados ubicado en la calle Bzenecká, en el barrio de Židenice, Brno. La vivienda cuenta con una logia acristalada con vistas a la ciudad, estancias amuebladas y electrodomésticos que incluyen lavadora. El precio mensual de alquiler es…",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ Pronájem bytu 3+1 70 m2",
+    "url": "https://www.ulovdomov.cz/inzerat/pronajem-brno-zidenice-bzenecka-3-1/5691985"
+   }
+  ],
   "yo": []
  },
  "revisar_last_id": "1575243588961566803",

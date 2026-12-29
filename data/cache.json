@@ -5242,6 +5242,49 @@
     "transfers": 1
    }
   ],
+  "49.2075,16.6605>station": [
+   {
+    "first_walk_min": 8,
+    "lines": [
+     "201",
+     "S2"
+    ],
+    "minutes": 23,
+    "modes": [
+     "BUS",
+     "REGIONAL_RAIL"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "27",
+     "3",
+     "RJ 1031"
+    ],
+    "minutes": 30,
+    "modes": [
+     "TROLLEYBUS",
+     "TRAM",
+     "LONG_DISTANCE"
+    ],
+    "transfers": 2
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "78",
+     "S2"
+    ],
+    "minutes": 31,
+    "modes": [
+     "BUS",
+     "REGIONAL_RAIL"
+    ],
+    "transfers": 1
+   }
+  ],
   "49.2080,16.5750>station": [
    {
     "first_walk_min": 8,
