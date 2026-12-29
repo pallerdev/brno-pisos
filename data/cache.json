@@ -6379,6 +6379,41 @@
     "transfers": 0
    }
   ],
+  "49.2135,16.5505>station": [
+   {
+    "first_walk_min": 12,
+    "lines": [
+     "1"
+    ],
+    "minutes": 38,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "67"
+    ],
+    "minutes": 42,
+    "modes": [
+     "BUS"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 12,
+    "lines": [
+     "1"
+    ],
+    "minutes": 38,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   }
+  ],
   "49.2135,16.5805>station": [
    {
     "first_walk_min": 7,
