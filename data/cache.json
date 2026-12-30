@@ -133,6 +133,10 @@
   ],
   "veveří, marešova, brno": null,
   "veveří, staňkova, brno": null,
+  "viniční, brno - židenice, brno": [
+   49.2018517,
+   16.6453096
+  ],
   "zikova, brno - líšeň, brno": [
    49.2093953,
    16.6782446
@@ -1075,6 +1079,47 @@
     "minutes": 37,
     "modes": [
      "TRAM",
+     "TRAM"
+    ],
+    "transfers": 1
+   }
+  ],
+  "49.1755,16.5530>station": [
+   {
+    "first_walk_min": 10,
+    "lines": [
+     "6",
+     "8"
+    ],
+    "minutes": 33,
+    "modes": [
+     "TRAM",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 10,
+    "lines": [
+     "6",
+     "8"
+    ],
+    "minutes": 33,
+    "modes": [
+     "TRAM",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "26",
+     "1"
+    ],
+    "minutes": 33,
+    "modes": [
+     "TROLLEYBUS",
      "TRAM"
     ],
     "transfers": 1
@@ -4208,6 +4253,56 @@
     "minutes": 30,
     "modes": [],
     "transfers": 0
+   }
+  ],
+  "49.2020,16.6455>station": [
+   {
+    "first_walk_min": 5,
+    "lines": [
+     "84",
+     "S6"
+    ],
+    "minutes": 22,
+    "modes": [
+     "BUS",
+     "REGIONAL_RAIL"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 6,
+    "lines": [
+     "2"
+    ],
+    "minutes": 23,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 14,
+    "lines": [
+     "S2"
+    ],
+    "minutes": 20,
+    "modes": [
+     "REGIONAL_RAIL"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 5,
+    "lines": [
+     "78",
+     "S2"
+    ],
+    "minutes": 18,
+    "modes": [
+     "BUS",
+     "REGIONAL_RAIL"
+    ],
+    "transfers": 1
    }
   ],
   "49.2020,16.6605>station": [
