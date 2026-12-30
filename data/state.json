@@ -4,8 +4,8 @@
  "failures": {},
  "last_digest": "2026-12-28",
  "llm": {
-  "count": 2,
-  "date": "2026-12-29"
+  "count": 1,
+  "date": "2026-12-30"
  },
  "pending": {
   "grupo": [
@@ -17,6 +17,15 @@
     },
     "title": "⚠️ Pronájem bytu 3+1 70 m2",
     "url": "https://www.ulovdomov.cz/inzerat/pronajem-brno-zidenice-bzenecka-3-1/5691985"
+   },
+   {
+    "color": 15844367,
+    "description": "🏠 Piso entero 3+1 · 88 m² · iDNES\n💰 3 pers. × 11.167 (total 33.500): 25.000 alquiler + 6.000 poplatky + ~2.500 energías (estimado)\n🚋 hlavní nádraží: 24 min · bus 67 directo · 6 min andando a la parada\n🛒 Kaufland · 285 m · ~5 min\n🧺 Lavadora: sí · 🛋️ Amueblado: no\n📅 Libre desde 04.01.2027\n❓ Preguntar: caro, solo si compensa, sin amueblar\n📝 Se alquila un amplio piso de 3+1 y 88 m² ubicado en la calle Poděbradova, en la zona de Ponava, Brno. El inmueble se ofrece sin amueblar, cuenta con una gran cocina con vistas al jardín y conexión para lavadora. Está disponible de inmediato para no fumadores y sin mascotas, con un alquiler de 25 00…",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ pronájem bytu 3+1 88 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-podebradova/6b344833246340051b0fa1b6/"
    }
   ],
   "yo": []
