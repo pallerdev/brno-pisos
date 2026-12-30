@@ -4,7 +4,7 @@
  "failures": {},
  "last_digest": "2026-12-28",
  "llm": {
-  "count": 1,
+  "count": 3,
   "date": "2026-12-30"
  },
  "pending": {
@@ -26,6 +26,15 @@
     },
     "title": "⚠️ pronájem bytu 3+1 88 m²",
     "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-podebradova/6b344833246340051b0fa1b6/"
+   },
+   {
+    "color": 15844367,
+    "description": "🏠 Piso entero 3+1 · 69 m² · iDNES · con comisión\n💰 3 pers. × 9.367 (total 28.100): 23.600 alquiler + 2.000 poplatky + ~2.500 energías (estimado)\n🚋 hlavní nádraží: 27 min · bus 403 → tranvía 8 · 2 min andando a la parada\n🛒 Albert · 437 m · ~7 min\n🧺 Lavadora: ? · 🛋️ Amueblado: sí\n📅 Libre desde 01.02.2027\n❓ Preguntar: lavadora no mencionada\n📝 Se alquila un piso de 3+1 y 69 m² con balcón en la planta baja de un edificio de paneles en la calle Čermákova, en la zona de Starý Lískovec, Brno. El apartamento está disponible a partir del 1 de febrero de 2027 y se ofrece parcialmente amueblado. El alquiler mensual es de 23.600 CZK más un antici…",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ pronájem bytu 3+1 69 m²",
+    "url": "https://reality.idnes.cz/detail/pronajem/byt/brno-cermakova/6b34d2a4fafeb51af1031bd7/"
    }
   ],
   "yo": []
