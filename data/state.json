@@ -5,11 +5,21 @@
  "last_digest": "2027-01-01",
  "llm": {
   "count": 1,
-  "date": "2027-01-01"
+  "date": "2027-01-02"
  },
  "pending": {
   "grupo": [],
-  "yo": []
+  "yo": [
+   {
+    "color": 15844367,
+    "description": "🏠 Piso entero 1+kk · Bazoš\n💰 6.500 CZK/mes en total: 6.500 alquiler (energías incluidas)\n🚋 oficina: 19 min · tranvía 10 directo · 5 min andando a la parada\n🛒 Brněnka · 363 m · ~6 min\n🧺 Lavadora: ? · 🛋️ Amueblado: ? · 🌳 Lužánky 800 m\n📍 Ubicación aproximada: tiempos y distancias orientativos\n❓ Preguntar: falta confirmar la calle para comprobar si está en la zona buscada, lavadora no mencionada\n📝 Pequeño y económico apartamento 1+kk en Královo Pole, Brno, ideal para una persona. El precio mensual del alquiler ya incluye los gastos de servicios (inkaso). Para más información es necesario contactar por teléfono.",
+    "footer": {
+     "text": "Rutas: Transitous (transitous.org)"
+    },
+    "title": "⚠️ ⭐ Levný, malý byt 1+kk pro 1 osobu. Minigarsoka se nachází v K",
+    "url": "https://reality.bazos.cz/inzerat/228402168/levny-maly-byt-1kk-pro-1-osobu-minigarsoka-se-nachazi-v-k.php"
+   }
+  ]
  },
  "revisar_last_id": "1575243588961566803",
  "revisar_retries": {},
