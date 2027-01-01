@@ -7752,6 +7752,69 @@
     "transfers": 1
    }
   ],
+  "49.2295,16.5895>station": [
+   {
+    "first_walk_min": 5,
+    "lines": [
+     "1"
+    ],
+    "minutes": 28,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 5,
+    "lines": [
+     "1"
+    ],
+    "minutes": 28,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "30",
+     "S3"
+    ],
+    "minutes": 27,
+    "modes": [
+     "TROLLEYBUS",
+     "REGIONAL_RAIL"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 5,
+    "lines": [
+     "1"
+    ],
+    "minutes": 28,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "6",
+     "R9",
+     "RJ 1031"
+    ],
+    "minutes": 29,
+    "modes": [
+     "TRAM",
+     "REGIONAL_RAIL",
+     "LONG_DISTANCE"
+    ],
+    "transfers": 2
+   }
+  ],
   "49.2295,16.6320>work": [
    {
     "first_walk_min": 4,
@@ -8236,6 +8299,104 @@
      "9"
     ],
     "minutes": 27,
+    "modes": [
+     "TRAM",
+     "TRAM"
+    ],
+    "transfers": 1
+   }
+  ],
+  "49.2440,16.5835>work": [
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "1"
+    ],
+    "minutes": 41,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "1",
+     "9"
+    ],
+    "minutes": 33,
+    "modes": [
+     "TRAM",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "1"
+    ],
+    "minutes": 41,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "1",
+     "9"
+    ],
+    "minutes": 34,
+    "modes": [
+     "TRAM",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "1"
+    ],
+    "minutes": 41,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "1",
+     "9"
+    ],
+    "minutes": 33,
+    "modes": [
+     "TRAM",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "1"
+    ],
+    "minutes": 41,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 7,
+    "lines": [
+     "1",
+     "9"
+    ],
+    "minutes": 34,
     "modes": [
      "TRAM",
      "TRAM"
