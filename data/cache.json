@@ -152,6 +152,10 @@
    49.2029974,
    16.6184283
   ],
+  "řečkovice, novoměstska, brno": [
+   49.2375328,
+   16.5873078
+  ],
   "štýřice, havlenova, brno": null,
   "štýřice, renneská třída, brno": null,
   "žabovřesky, vychodilova, brno": [
@@ -8207,6 +8211,104 @@
     "minutes": 38,
     "modes": [
      "BUS",
+     "TRAM"
+    ],
+    "transfers": 1
+   }
+  ],
+  "49.2375,16.5875>work": [
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "1"
+    ],
+    "minutes": 37,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "1",
+     "9"
+    ],
+    "minutes": 30,
+    "modes": [
+     "TRAM",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "1"
+    ],
+    "minutes": 37,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "1",
+     "9"
+    ],
+    "minutes": 29,
+    "modes": [
+     "TRAM",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "1"
+    ],
+    "minutes": 37,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "1",
+     "9"
+    ],
+    "minutes": 30,
+    "modes": [
+     "TRAM",
+     "TRAM"
+    ],
+    "transfers": 1
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "1"
+    ],
+    "minutes": 37,
+    "modes": [
+     "TRAM"
+    ],
+    "transfers": 0
+   },
+   {
+    "first_walk_min": 4,
+    "lines": [
+     "1",
+     "9"
+    ],
+    "minutes": 29,
+    "modes": [
+     "TRAM",
      "TRAM"
     ],
     "transfers": 1
